@@ -1,0 +1,1497 @@
+"Notes","Disease","Disease Code","Year","Year Code","Regions/States","Regions/States Code",Case Count
+,"Lyme disease, Total","11080","2016","2016","United States","U.S.",36429
+,"Lyme disease, Total","11080","2016","2016","New England","REGION1",5988
+,"Lyme disease, Total","11080","2016","2016","Connecticut","09",1748
+,"Lyme disease, Total","11080","2016","2016","Maine","23",1487
+,"Lyme disease, Total","11080","2016","2016","Massachusetts","25",198
+,"Lyme disease, Total","11080","2016","2016","New Hampshire","33",891
+,"Lyme disease, Total","11080","2016","2016","Rhode Island","44",903
+,"Lyme disease, Total","11080","2016","2016","Vermont","50",761
+,"Lyme disease, Total","11080","2016","2016","Middle Atlantic","REGION2",19675
+,"Lyme disease, Total","11080","2016","2016","New Jersey","34",4350
+,"Lyme disease, Total","11080","2016","2016","New York (excluding New York City)","36888",2936
+,"Lyme disease, Total","11080","2016","2016","New York City","75772",946
+,"Lyme disease, Total","11080","2016","2016","Pennsylvania","42",11443
+,"Lyme disease, Total","11080","2016","2016","East North Central","REGION3",3065
+,"Lyme disease, Total","11080","2016","2016","Illinois","17",237
+,"Lyme disease, Total","11080","2016","2016","Indiana","18",152
+,"Lyme disease, Total","11080","2016","2016","Michigan","26",221
+,"Lyme disease, Total","11080","2016","2016","Ohio","39",160
+,"Lyme disease, Total","11080","2016","2016","Wisconsin","55",2295
+,"Lyme disease, Total","11080","2016","2016","West North Central","REGION4",2464
+,"Lyme disease, Total","11080","2016","2016","Iowa","19",232
+,"Lyme disease, Total","11080","2016","2016","Kansas","20",39
+,"Lyme disease, Total","11080","2016","2016","Minnesota","27",2126
+,"Lyme disease, Total","11080","2016","2016","Missouri","29",10
+,"Lyme disease, Total","11080","2016","2016","Nebraska","31",14
+,"Lyme disease, Total","11080","2016","2016","North Dakota","38",32
+,"Lyme disease, Total","11080","2016","2016","South Dakota","46",11
+,"Lyme disease, Total","11080","2016","2016","South Atlantic","REGION5",4736
+,"Lyme disease, Total","11080","2016","2016","Delaware","10",506
+,"Lyme disease, Total","11080","2016","2016","District of Columbia","11",103
+,"Lyme disease, Total","11080","2016","2016","Florida","12",216
+,"Lyme disease, Total","11080","2016","2016","Georgia","13",4
+,"Lyme disease, Total","11080","2016","2016","Maryland","24",1866
+,"Lyme disease, Total","11080","2016","2016","North Carolina","37",272
+,"Lyme disease, Total","11080","2016","2016","South Carolina","45",51
+,"Lyme disease, Total","11080","2016","2016","Virginia","51",1350
+,"Lyme disease, Total","11080","2016","2016","West Virginia","54",368
+,"Lyme disease, Total","11080","2016","2016","East South Central","REGION6",97
+,"Lyme disease, Total","11080","2016","2016","Alabama","01",38
+,"Lyme disease, Total","11080","2016","2016","Kentucky","21",33
+,"Lyme disease, Total","11080","2016","2016","Mississippi","28",1
+,"Lyme disease, Total","11080","2016","2016","Tennessee","47",25
+,"Lyme disease, Total","11080","2016","2016","West South Central","REGION7",80
+,"Lyme disease, Total","11080","2016","2016","Arkansas","05",2
+,"Lyme disease, Total","11080","2016","2016","Louisiana","22",7
+,"Lyme disease, Total","11080","2016","2016","Oklahoma","40",0
+,"Lyme disease, Total","11080","2016","2016","Texas","48",71
+,"Lyme disease, Total","11080","2016","2016","Mountain","REGION8",83
+,"Lyme disease, Total","11080","2016","2016","Arizona","04",13
+,"Lyme disease, Total","11080","2016","2016","Colorado","08",0
+,"Lyme disease, Total","11080","2016","2016","Idaho","16",17
+,"Lyme disease, Total","11080","2016","2016","Montana","30",17
+,"Lyme disease, Total","11080","2016","2016","Nevada","32",15
+,"Lyme disease, Total","11080","2016","2016","New Mexico","35",1
+,"Lyme disease, Total","11080","2016","2016","Utah","49",19
+,"Lyme disease, Total","11080","2016","2016","Wyoming","56",1
+,"Lyme disease, Total","11080","2016","2016","Pacific","REGION9",241
+,"Lyme disease, Total","11080","2016","2016","Alaska","02",15
+,"Lyme disease, Total","11080","2016","2016","California","06",134
+,"Lyme disease, Total","11080","2016","2016","Hawaii","15",Not Reportable
+,"Lyme disease, Total","11080","2016","2016","Oregon","41",61
+,"Lyme disease, Total","11080","2016","2016","Washington","53",31
+,"Lyme disease, Total","11080","2016","2016","Territories","REGION10",0
+,"Lyme disease, Total","11080","2016","2016","American Samoa","60",Not Reportable
+,"Lyme disease, Total","11080","2016","2016","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Total","11080","2016","2016","Guam","66",0
+,"Lyme disease, Total","11080","2016","2016","Puerto Rico","72",Not Reportable
+,"Lyme disease, Total","11080","2016","2016","U.S. Virgin Islands","78",0
+,"Lyme disease, Total","11080","2016","2016","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Total","11080","2017","2017","United States","U.S.",42743
+,"Lyme disease, Total","11080","2017","2017","New England","REGION1",7916
+,"Lyme disease, Total","11080","2017","2017","Connecticut","09",2051
+,"Lyme disease, Total","11080","2017","2017","Maine","23",1850
+,"Lyme disease, Total","11080","2017","2017","Massachusetts","25",410
+,"Lyme disease, Total","11080","2017","2017","New Hampshire","33",1381
+,"Lyme disease, Total","11080","2017","2017","Rhode Island","44",1132
+,"Lyme disease, Total","11080","2017","2017","Vermont","50",1092
+,"Lyme disease, Total","11080","2017","2017","Middle Atlantic","REGION2",22147
+,"Lyme disease, Total","11080","2017","2017","New Jersey","34",5092
+,"Lyme disease, Total","11080","2017","2017","New York (excluding New York City)","36888",4072
+,"Lyme disease, Total","11080","2017","2017","New York City","75772",1083
+,"Lyme disease, Total","11080","2017","2017","Pennsylvania","42",11900
+,"Lyme disease, Total","11080","2017","2017","East North Central","REGION3",3976
+,"Lyme disease, Total","11080","2017","2017","Illinois","17",273
+,"Lyme disease, Total","11080","2017","2017","Indiana","18",142
+,"Lyme disease, Total","11080","2017","2017","Michigan","26",291
+,"Lyme disease, Total","11080","2017","2017","Ohio","39",270
+,"Lyme disease, Total","11080","2017","2017","Wisconsin","55",3000
+,"Lyme disease, Total","11080","2017","2017","West North Central","REGION4",2707
+,"Lyme disease, Total","11080","2017","2017","Iowa","19",255
+,"Lyme disease, Total","11080","2017","2017","Kansas","20",40
+,"Lyme disease, Total","11080","2017","2017","Minnesota","27",2318
+,"Lyme disease, Total","11080","2017","2017","Missouri","29",12
+,"Lyme disease, Total","11080","2017","2017","Nebraska","31",14
+,"Lyme disease, Total","11080","2017","2017","North Dakota","38",56
+,"Lyme disease, Total","11080","2017","2017","South Dakota","46",12
+,"Lyme disease, Total","11080","2017","2017","South Atlantic","REGION5",5422
+,"Lyme disease, Total","11080","2017","2017","Delaware","10",608
+,"Lyme disease, Total","11080","2017","2017","District of Columbia","11",84
+,"Lyme disease, Total","11080","2017","2017","Florida","12",210
+,"Lyme disease, Total","11080","2017","2017","Georgia","13",8
+,"Lyme disease, Total","11080","2017","2017","Maryland","24",1891
+,"Lyme disease, Total","11080","2017","2017","North Carolina","37",295
+,"Lyme disease, Total","11080","2017","2017","South Carolina","45",21
+,"Lyme disease, Total","11080","2017","2017","Virginia","51",1657
+,"Lyme disease, Total","11080","2017","2017","West Virginia","54",648
+,"Lyme disease, Total","11080","2017","2017","East South Central","REGION6",109
+,"Lyme disease, Total","11080","2017","2017","Alabama","01",41
+,"Lyme disease, Total","11080","2017","2017","Kentucky","21",20
+,"Lyme disease, Total","11080","2017","2017","Mississippi","28",1
+,"Lyme disease, Total","11080","2017","2017","Tennessee","47",47
+,"Lyme disease, Total","11080","2017","2017","West South Central","REGION7",77
+,"Lyme disease, Total","11080","2017","2017","Arkansas","05",6
+,"Lyme disease, Total","11080","2017","2017","Louisiana","22",12
+,"Lyme disease, Total","11080","2017","2017","Oklahoma","40",1
+,"Lyme disease, Total","11080","2017","2017","Texas","48",58
+,"Lyme disease, Total","11080","2017","2017","Mountain","REGION8",113
+,"Lyme disease, Total","11080","2017","2017","Arizona","04",28
+,"Lyme disease, Total","11080","2017","2017","Colorado","08",4
+,"Lyme disease, Total","11080","2017","2017","Idaho","16",20
+,"Lyme disease, Total","11080","2017","2017","Montana","30",12
+,"Lyme disease, Total","11080","2017","2017","Nevada","32",17
+,"Lyme disease, Total","11080","2017","2017","New Mexico","35",3
+,"Lyme disease, Total","11080","2017","2017","Utah","49",25
+,"Lyme disease, Total","11080","2017","2017","Wyoming","56",4
+,"Lyme disease, Total","11080","2017","2017","Pacific","REGION9",276
+,"Lyme disease, Total","11080","2017","2017","Alaska","02",10
+,"Lyme disease, Total","11080","2017","2017","California","06",145
+,"Lyme disease, Total","11080","2017","2017","Hawaii","15",Not Reportable
+,"Lyme disease, Total","11080","2017","2017","Oregon","41",84
+,"Lyme disease, Total","11080","2017","2017","Washington","53",37
+,"Lyme disease, Total","11080","2017","2017","Territories","REGION10",0
+,"Lyme disease, Total","11080","2017","2017","American Samoa","60",Not Reportable
+,"Lyme disease, Total","11080","2017","2017","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Total","11080","2017","2017","Guam","66",0
+,"Lyme disease, Total","11080","2017","2017","Puerto Rico","72",Not Reportable
+,"Lyme disease, Total","11080","2017","2017","U.S. Virgin Islands","78",0
+,"Lyme disease, Total","11080","2017","2017","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Total","11080","2018","2018","United States","U.S.",33666
+,"Lyme disease, Total","11080","2018","2018","New England","REGION1",6395
+,"Lyme disease, Total","11080","2018","2018","Connecticut","09",1859
+,"Lyme disease, Total","11080","2018","2018","Maine","23",1405
+,"Lyme disease, Total","11080","2018","2018","Massachusetts","25",16
+,"Lyme disease, Total","11080","2018","2018","New Hampshire","33",1428
+,"Lyme disease, Total","11080","2018","2018","Rhode Island","44",1111
+,"Lyme disease, Total","11080","2018","2018","Vermont","50",576
+,"Lyme disease, Total","11080","2018","2018","Middle Atlantic","REGION2",17846
+,"Lyme disease, Total","11080","2018","2018","New Jersey","34",4000
+,"Lyme disease, Total","11080","2018","2018","New York (excluding New York City)","36888",2886
+,"Lyme disease, Total","11080","2018","2018","New York City","75772",752
+,"Lyme disease, Total","11080","2018","2018","Pennsylvania","42",10208
+,"Lyme disease, Total","11080","2018","2018","East North Central","REGION3",2855
+,"Lyme disease, Total","11080","2018","2018","Illinois","17",276
+,"Lyme disease, Total","11080","2018","2018","Indiana","18",155
+,"Lyme disease, Total","11080","2018","2018","Michigan","26",262
+,"Lyme disease, Total","11080","2018","2018","Ohio","39",293
+,"Lyme disease, Total","11080","2018","2018","Wisconsin","55",1869
+,"Lyme disease, Total","11080","2018","2018","West North Central","REGION4",1920
+,"Lyme disease, Total","11080","2018","2018","Iowa","19",283
+,"Lyme disease, Total","11080","2018","2018","Kansas","20",30
+,"Lyme disease, Total","11080","2018","2018","Minnesota","27",1541
+,"Lyme disease, Total","11080","2018","2018","Missouri","29",11
+,"Lyme disease, Total","11080","2018","2018","Nebraska","31",15
+,"Lyme disease, Total","11080","2018","2018","North Dakota","38",33
+,"Lyme disease, Total","11080","2018","2018","South Dakota","46",7
+,"Lyme disease, Total","11080","2018","2018","South Atlantic","REGION5",4230
+,"Lyme disease, Total","11080","2018","2018","Delaware","10",520
+,"Lyme disease, Total","11080","2018","2018","District of Columbia","11",79
+,"Lyme disease, Total","11080","2018","2018","Florida","12",169
+,"Lyme disease, Total","11080","2018","2018","Georgia","13",19
+,"Lyme disease, Total","11080","2018","2018","Maryland","24",1382
+,"Lyme disease, Total","11080","2018","2018","North Carolina","37",212
+,"Lyme disease, Total","11080","2018","2018","South Carolina","45",39
+,"Lyme disease, Total","11080","2018","2018","Virginia","51",1139
+,"Lyme disease, Total","11080","2018","2018","West Virginia","54",671
+,"Lyme disease, Total","11080","2018","2018","East South Central","REGION6",91
+,"Lyme disease, Total","11080","2018","2018","Alabama","01",36
+,"Lyme disease, Total","11080","2018","2018","Kentucky","21",22
+,"Lyme disease, Total","11080","2018","2018","Mississippi","28",4
+,"Lyme disease, Total","11080","2018","2018","Tennessee","47",29
+,"Lyme disease, Total","11080","2018","2018","West South Central","REGION7",55
+,"Lyme disease, Total","11080","2018","2018","Arkansas","05",4
+,"Lyme disease, Total","11080","2018","2018","Louisiana","22",4
+,"Lyme disease, Total","11080","2018","2018","Oklahoma","40",0
+,"Lyme disease, Total","11080","2018","2018","Texas","48",47
+,"Lyme disease, Total","11080","2018","2018","Mountain","REGION8",69
+,"Lyme disease, Total","11080","2018","2018","Arizona","04",7
+,"Lyme disease, Total","11080","2018","2018","Colorado","08",3
+,"Lyme disease, Total","11080","2018","2018","Idaho","16",9
+,"Lyme disease, Total","11080","2018","2018","Montana","30",7
+,"Lyme disease, Total","11080","2018","2018","Nevada","32",14
+,"Lyme disease, Total","11080","2018","2018","New Mexico","35",2
+,"Lyme disease, Total","11080","2018","2018","Utah","49",27
+,"Lyme disease, Total","11080","2018","2018","Wyoming","56",0
+,"Lyme disease, Total","11080","2018","2018","Pacific","REGION9",205
+,"Lyme disease, Total","11080","2018","2018","Alaska","02",11
+,"Lyme disease, Total","11080","2018","2018","California","06",104
+,"Lyme disease, Total","11080","2018","2018","Hawaii","15",Not Reportable
+,"Lyme disease, Total","11080","2018","2018","Oregon","41",70
+,"Lyme disease, Total","11080","2018","2018","Washington","53",20
+,"Lyme disease, Total","11080","2018","2018","Territories","REGION10",1
+,"Lyme disease, Total","11080","2018","2018","American Samoa","60",Not Reportable
+,"Lyme disease, Total","11080","2018","2018","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Total","11080","2018","2018","Guam","66",1
+,"Lyme disease, Total","11080","2018","2018","Puerto Rico","72",Not Reportable
+,"Lyme disease, Total","11080","2018","2018","U.S. Virgin Islands","78",0
+,"Lyme disease, Total","11080","2018","2018","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Total","11080","2019","2019","United States","U.S.",34945
+,"Lyme disease, Total","11080","2019","2019","New England","REGION1",7152
+,"Lyme disease, Total","11080","2019","2019","Connecticut","09",1233
+,"Lyme disease, Total","11080","2019","2019","Maine","23",2167
+,"Lyme disease, Total","11080","2019","2019","Massachusetts","25",7
+,"Lyme disease, Total","11080","2019","2019","New Hampshire","33",1710
+,"Lyme disease, Total","11080","2019","2019","Rhode Island","44",971
+,"Lyme disease, Total","11080","2019","2019","Vermont","50",1064
+,"Lyme disease, Total","11080","2019","2019","Middle Atlantic","REGION2",16860
+,"Lyme disease, Total","11080","2019","2019","New Jersey","34",3619
+,"Lyme disease, Total","11080","2019","2019","New York (excluding New York City)","36888",3487
+,"Lyme disease, Total","11080","2019","2019","New York City","75772",756
+,"Lyme disease, Total","11080","2019","2019","Pennsylvania","42",8998
+,"Lyme disease, Total","11080","2019","2019","East North Central","REGION3",3642
+,"Lyme disease, Total","11080","2019","2019","Illinois","17",395
+,"Lyme disease, Total","11080","2019","2019","Indiana","18",189
+,"Lyme disease, Total","11080","2019","2019","Michigan","26",413
+,"Lyme disease, Total","11080","2019","2019","Ohio","39",467
+,"Lyme disease, Total","11080","2019","2019","Wisconsin","55",2178
+,"Lyme disease, Total","11080","2019","2019","West North Central","REGION4",1941
+,"Lyme disease, Total","11080","2019","2019","Iowa","19",303
+,"Lyme disease, Total","11080","2019","2019","Kansas","20",35
+,"Lyme disease, Total","11080","2019","2019","Minnesota","27",1528
+,"Lyme disease, Total","11080","2019","2019","Missouri","29",17
+,"Lyme disease, Total","11080","2019","2019","Nebraska","31",10
+,"Lyme disease, Total","11080","2019","2019","North Dakota","38",38
+,"Lyme disease, Total","11080","2019","2019","South Dakota","46",10
+,"Lyme disease, Total","11080","2019","2019","South Atlantic","REGION5",4803
+,"Lyme disease, Total","11080","2019","2019","Delaware","10",641
+,"Lyme disease, Total","11080","2019","2019","District of Columbia","11",100
+,"Lyme disease, Total","11080","2019","2019","Florida","12",162
+,"Lyme disease, Total","11080","2019","2019","Georgia","13",18
+,"Lyme disease, Total","11080","2019","2019","Maryland","24",1417
+,"Lyme disease, Total","11080","2019","2019","North Carolina","37",334
+,"Lyme disease, Total","11080","2019","2019","South Carolina","45",47
+,"Lyme disease, Total","11080","2019","2019","Virginia","51",1199
+,"Lyme disease, Total","11080","2019","2019","West Virginia","54",885
+,"Lyme disease, Total","11080","2019","2019","East South Central","REGION6",137
+,"Lyme disease, Total","11080","2019","2019","Alabama","01",66
+,"Lyme disease, Total","11080","2019","2019","Kentucky","21",22
+,"Lyme disease, Total","11080","2019","2019","Mississippi","28",4
+,"Lyme disease, Total","11080","2019","2019","Tennessee","47",45
+,"Lyme disease, Total","11080","2019","2019","West South Central","REGION7",67
+,"Lyme disease, Total","11080","2019","2019","Arkansas","05",18
+,"Lyme disease, Total","11080","2019","2019","Louisiana","22",8
+,"Lyme disease, Total","11080","2019","2019","Oklahoma","40",0
+,"Lyme disease, Total","11080","2019","2019","Texas","48",41
+,"Lyme disease, Total","11080","2019","2019","Mountain","REGION8",88
+,"Lyme disease, Total","11080","2019","2019","Arizona","04",10
+,"Lyme disease, Total","11080","2019","2019","Colorado","08",8
+,"Lyme disease, Total","11080","2019","2019","Idaho","16",14
+,"Lyme disease, Total","11080","2019","2019","Montana","30",8
+,"Lyme disease, Total","11080","2019","2019","Nevada","32",17
+,"Lyme disease, Total","11080","2019","2019","New Mexico","35",7
+,"Lyme disease, Total","11080","2019","2019","Utah","49",19
+,"Lyme disease, Total","11080","2019","2019","Wyoming","56",5
+,"Lyme disease, Total","11080","2019","2019","Pacific","REGION9",255
+,"Lyme disease, Total","11080","2019","2019","Alaska","02",3
+,"Lyme disease, Total","11080","2019","2019","California","06",144
+,"Lyme disease, Total","11080","2019","2019","Hawaii","15",Not Reportable
+,"Lyme disease, Total","11080","2019","2019","Oregon","41",65
+,"Lyme disease, Total","11080","2019","2019","Washington","53",43
+,"Lyme disease, Total","11080","2019","2019","Territories","REGION10",0
+,"Lyme disease, Total","11080","2019","2019","American Samoa","60",Not Reportable
+,"Lyme disease, Total","11080","2019","2019","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Total","11080","2019","2019","Guam","66",0
+,"Lyme disease, Total","11080","2019","2019","Puerto Rico","72",Not Reportable
+,"Lyme disease, Total","11080","2019","2019","U.S. Virgin Islands","78",0
+,"Lyme disease, Total","11080","2019","2019","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Total","11080","2020","2020","United States","U.S.",18000
+,"Lyme disease, Total","11080","2020","2020","New England","REGION1",3046
+,"Lyme disease, Total","11080","2020","2020","Connecticut","09",614
+,"Lyme disease, Total","11080","2020","2020","Maine","23",1128
+,"Lyme disease, Total","11080","2020","2020","Massachusetts","25",107
+,"Lyme disease, Total","11080","2020","2020","New Hampshire","33",299
+,"Lyme disease, Total","11080","2020","2020","Rhode Island","44",839
+,"Lyme disease, Total","11080","2020","2020","Vermont","50",59
+,"Lyme disease, Total","11080","2020","2020","Middle Atlantic","REGION2",8140
+,"Lyme disease, Total","11080","2020","2020","New Jersey","34",2566
+,"Lyme disease, Total","11080","2020","2020","New York (excluding New York City)","36888",1528
+,"Lyme disease, Total","11080","2020","2020","New York City","75772",712
+,"Lyme disease, Total","11080","2020","2020","Pennsylvania","42",3334
+,"Lyme disease, Total","11080","2020","2020","East North Central","REGION3",2831
+,"Lyme disease, Total","11080","2020","2020","Illinois","17",295
+,"Lyme disease, Total","11080","2020","2020","Indiana","18",212
+,"Lyme disease, Total","11080","2020","2020","Michigan","26",468
+,"Lyme disease, Total","11080","2020","2020","Ohio","39",409
+,"Lyme disease, Total","11080","2020","2020","Wisconsin","55",1447
+,"Lyme disease, Total","11080","2020","2020","West North Central","REGION4",330
+,"Lyme disease, Total","11080","2020","2020","Iowa","19",257
+,"Lyme disease, Total","11080","2020","2020","Kansas","20",17
+,"Lyme disease, Total","11080","2020","2020","Minnesota","27",0
+,"Lyme disease, Total","11080","2020","2020","Missouri","29",7
+,"Lyme disease, Total","11080","2020","2020","Nebraska","31",5
+,"Lyme disease, Total","11080","2020","2020","North Dakota","38",36
+,"Lyme disease, Total","11080","2020","2020","South Dakota","46",8
+,"Lyme disease, Total","11080","2020","2020","South Atlantic","REGION5",3402
+,"Lyme disease, Total","11080","2020","2020","Delaware","10",355
+,"Lyme disease, Total","11080","2020","2020","District of Columbia","11",120
+,"Lyme disease, Total","11080","2020","2020","Florida","12",121
+,"Lyme disease, Total","11080","2020","2020","Georgia","13",32
+,"Lyme disease, Total","11080","2020","2020","Maryland","24",842
+,"Lyme disease, Total","11080","2020","2020","North Carolina","37",264
+,"Lyme disease, Total","11080","2020","2020","South Carolina","45",48
+,"Lyme disease, Total","11080","2020","2020","Virginia","51",555
+,"Lyme disease, Total","11080","2020","2020","West Virginia","54",1065
+,"Lyme disease, Total","11080","2020","2020","East South Central","REGION6",85
+,"Lyme disease, Total","11080","2020","2020","Alabama","01",14
+,"Lyme disease, Total","11080","2020","2020","Kentucky","21",32
+,"Lyme disease, Total","11080","2020","2020","Mississippi","28",1
+,"Lyme disease, Total","11080","2020","2020","Tennessee","47",38
+,"Lyme disease, Total","11080","2020","2020","West South Central","REGION7",25
+,"Lyme disease, Total","11080","2020","2020","Arkansas","05",12
+,"Lyme disease, Total","11080","2020","2020","Louisiana","22",2
+,"Lyme disease, Total","11080","2020","2020","Oklahoma","40",0
+,"Lyme disease, Total","11080","2020","2020","Texas","48",11
+,"Lyme disease, Total","11080","2020","2020","Mountain","REGION8",29
+,"Lyme disease, Total","11080","2020","2020","Arizona","04",2
+,"Lyme disease, Total","11080","2020","2020","Colorado","08",0
+,"Lyme disease, Total","11080","2020","2020","Idaho","16",6
+,"Lyme disease, Total","11080","2020","2020","Montana","30",3
+,"Lyme disease, Total","11080","2020","2020","Nevada","32",4
+,"Lyme disease, Total","11080","2020","2020","New Mexico","35",0
+,"Lyme disease, Total","11080","2020","2020","Utah","49",14
+,"Lyme disease, Total","11080","2020","2020","Wyoming","56",0
+,"Lyme disease, Total","11080","2020","2020","Pacific","REGION9",112
+,"Lyme disease, Total","11080","2020","2020","Alaska","02",0
+,"Lyme disease, Total","11080","2020","2020","California","06",53
+,"Lyme disease, Total","11080","2020","2020","Hawaii","15",Not Reportable
+,"Lyme disease, Total","11080","2020","2020","Oregon","41",39
+,"Lyme disease, Total","11080","2020","2020","Washington","53",20
+,"Lyme disease, Total","11080","2020","2020","Territories","REGION10",0
+,"Lyme disease, Total","11080","2020","2020","American Samoa","60",Not Reportable
+,"Lyme disease, Total","11080","2020","2020","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Total","11080","2020","2020","Guam","66",0
+,"Lyme disease, Total","11080","2020","2020","Puerto Rico","72",Not Reportable
+,"Lyme disease, Total","11080","2020","2020","U.S. Virgin Islands","78",0
+,"Lyme disease, Total","11080","2020","2020","Non-U.S. Residents","REGION11",0
+,"Lyme disease, Total","11080","2021","2021","United States","U.S.",24610
+,"Lyme disease, Total","11080","2021","2021","New England","REGION1",3570
+,"Lyme disease, Total","11080","2021","2021","Connecticut","09",541
+,"Lyme disease, Total","11080","2021","2021","Maine","23",1510
+,"Lyme disease, Total","11080","2021","2021","Massachusetts","25",27
+,"Lyme disease, Total","11080","2021","2021","New Hampshire","33",397
+,"Lyme disease, Total","11080","2021","2021","Rhode Island","44",980
+,"Lyme disease, Total","11080","2021","2021","Vermont","50",115
+,"Lyme disease, Total","11080","2021","2021","Middle Atlantic","REGION2",9424
+,"Lyme disease, Total","11080","2021","2021","New Jersey","34",3518
+,"Lyme disease, Total","11080","2021","2021","New York (excluding New York City)","36888",2187
+,"Lyme disease, Total","11080","2021","2021","New York City","75772",819
+,"Lyme disease, Total","11080","2021","2021","Pennsylvania","42",2900
+,"Lyme disease, Total","11080","2021","2021","East North Central","REGION3",4499
+,"Lyme disease, Total","11080","2021","2021","Illinois","17",540
+,"Lyme disease, Total","11080","2021","2021","Indiana","18",314
+,"Lyme disease, Total","11080","2021","2021","Michigan","26",862
+,"Lyme disease, Total","11080","2021","2021","Ohio","39",590
+,"Lyme disease, Total","11080","2021","2021","Wisconsin","55",2193
+,"Lyme disease, Total","11080","2021","2021","West North Central","REGION4",2350
+,"Lyme disease, Total","11080","2021","2021","Iowa","19",359
+,"Lyme disease, Total","11080","2021","2021","Kansas","20",22
+,"Lyme disease, Total","11080","2021","2021","Minnesota","27",1902
+,"Lyme disease, Total","11080","2021","2021","Missouri","29",7
+,"Lyme disease, Total","11080","2021","2021","Nebraska","31",10
+,"Lyme disease, Total","11080","2021","2021","North Dakota","38",34
+,"Lyme disease, Total","11080","2021","2021","South Dakota","46",16
+,"Lyme disease, Total","11080","2021","2021","South Atlantic","REGION5",4286
+,"Lyme disease, Total","11080","2021","2021","Delaware","10",140
+,"Lyme disease, Total","11080","2021","2021","District of Columbia","11",91
+,"Lyme disease, Total","11080","2021","2021","Florida","12",193
+,"Lyme disease, Total","11080","2021","2021","Georgia","13",35
+,"Lyme disease, Total","11080","2021","2021","Maryland","24",916
+,"Lyme disease, Total","11080","2021","2021","North Carolina","37",338
+,"Lyme disease, Total","11080","2021","2021","South Carolina","45",76
+,"Lyme disease, Total","11080","2021","2021","Virginia","51",705
+,"Lyme disease, Total","11080","2021","2021","West Virginia","54",1792
+,"Lyme disease, Total","11080","2021","2021","East South Central","REGION6",150
+,"Lyme disease, Total","11080","2021","2021","Alabama","01",51
+,"Lyme disease, Total","11080","2021","2021","Kentucky","21",41
+,"Lyme disease, Total","11080","2021","2021","Mississippi","28",1
+,"Lyme disease, Total","11080","2021","2021","Tennessee","47",57
+,"Lyme disease, Total","11080","2021","2021","West South Central","REGION7",47
+,"Lyme disease, Total","11080","2021","2021","Arkansas","05",11
+,"Lyme disease, Total","11080","2021","2021","Louisiana","22",4
+,"Lyme disease, Total","11080","2021","2021","Oklahoma","40",0
+,"Lyme disease, Total","11080","2021","2021","Texas","48",32
+,"Lyme disease, Total","11080","2021","2021","Mountain","REGION8",61
+,"Lyme disease, Total","11080","2021","2021","Arizona","04",3
+,"Lyme disease, Total","11080","2021","2021","Colorado","08",0
+,"Lyme disease, Total","11080","2021","2021","Idaho","16",6
+,"Lyme disease, Total","11080","2021","2021","Montana","30",13
+,"Lyme disease, Total","11080","2021","2021","Nevada","32",17
+,"Lyme disease, Total","11080","2021","2021","New Mexico","35",2
+,"Lyme disease, Total","11080","2021","2021","Utah","49",18
+,"Lyme disease, Total","11080","2021","2021","Wyoming","56",2
+,"Lyme disease, Total","11080","2021","2021","Pacific","REGION9",223
+,"Lyme disease, Total","11080","2021","2021","Alaska","02",0
+,"Lyme disease, Total","11080","2021","2021","California","06",106
+,"Lyme disease, Total","11080","2021","2021","Hawaii","15",Not Reportable
+,"Lyme disease, Total","11080","2021","2021","Oregon","41",74
+,"Lyme disease, Total","11080","2021","2021","Washington","53",43
+,"Lyme disease, Total","11080","2021","2021","Territories","REGION10",1
+,"Lyme disease, Total","11080","2021","2021","American Samoa","60",Not Reportable
+,"Lyme disease, Total","11080","2021","2021","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Total","11080","2021","2021","Guam","66",0
+,"Lyme disease, Total","11080","2021","2021","Puerto Rico","72",Not Reportable
+,"Lyme disease, Total","11080","2021","2021","U.S. Virgin Islands","78",1
+,"Lyme disease, Total","11080","2021","2021","Non-U.S. Residents","REGION11",0
+,"Lyme disease, Total","11080","2022","2022","United States","U.S.",62428
+,"Lyme disease, Total","11080","2022","2022","New England","REGION1",14450
+,"Lyme disease, Total","11080","2022","2022","Connecticut","09",2022
+,"Lyme disease, Total","11080","2022","2022","Maine","23",2653
+,"Lyme disease, Total","11080","2022","2022","Massachusetts","25",5052
+,"Lyme disease, Total","11080","2022","2022","New Hampshire","33",1085
+,"Lyme disease, Total","11080","2022","2022","Rhode Island","44",2326
+,"Lyme disease, Total","11080","2022","2022","Vermont","50",1312
+,"Lyme disease, Total","11080","2022","2022","Middle Atlantic","REGION2",30985
+,"Lyme disease, Total","11080","2022","2022","New Jersey","34",5897
+,"Lyme disease, Total","11080","2022","2022","New York (excluding New York City)","36888",14659
+,"Lyme disease, Total","11080","2022","2022","New York City","75772",2016
+,"Lyme disease, Total","11080","2022","2022","Pennsylvania","42",8413
+,"Lyme disease, Total","11080","2022","2022","East North Central","REGION3",6813
+,"Lyme disease, Total","11080","2022","2022","Illinois","17",259
+,"Lyme disease, Total","11080","2022","2022","Indiana","18",236
+,"Lyme disease, Total","11080","2022","2022","Michigan","26",557
+,"Lyme disease, Total","11080","2022","2022","Ohio","39",553
+,"Lyme disease, Total","11080","2022","2022","Wisconsin","55",5208
+,"Lyme disease, Total","11080","2022","2022","West North Central","REGION4",2898
+,"Lyme disease, Total","11080","2022","2022","Iowa","19",154
+,"Lyme disease, Total","11080","2022","2022","Kansas","20",9
+,"Lyme disease, Total","11080","2022","2022","Minnesota","27",2685
+,"Lyme disease, Total","11080","2022","2022","Missouri","29",7
+,"Lyme disease, Total","11080","2022","2022","Nebraska","31",9
+,"Lyme disease, Total","11080","2022","2022","North Dakota","38",22
+,"Lyme disease, Total","11080","2022","2022","South Dakota","46",12
+,"Lyme disease, Total","11080","2022","2022","South Atlantic","REGION5",6870
+,"Lyme disease, Total","11080","2022","2022","Delaware","10",298
+,"Lyme disease, Total","11080","2022","2022","District of Columbia","11",77
+,"Lyme disease, Total","11080","2022","2022","Florida","12",233
+,"Lyme disease, Total","11080","2022","2022","Georgia","13",31
+,"Lyme disease, Total","11080","2022","2022","Maryland","24",2035
+,"Lyme disease, Total","11080","2022","2022","North Carolina","37",279
+,"Lyme disease, Total","11080","2022","2022","South Carolina","45",44
+,"Lyme disease, Total","11080","2022","2022","Virginia","51",1403
+,"Lyme disease, Total","11080","2022","2022","West Virginia","54",2470
+,"Lyme disease, Total","11080","2022","2022","East South Central","REGION6",139
+,"Lyme disease, Total","11080","2022","2022","Alabama","01",32
+,"Lyme disease, Total","11080","2022","2022","Kentucky","21",72
+,"Lyme disease, Total","11080","2022","2022","Mississippi","28",3
+,"Lyme disease, Total","11080","2022","2022","Tennessee","47",32
+,"Lyme disease, Total","11080","2022","2022","West South Central","REGION7",30
+,"Lyme disease, Total","11080","2022","2022","Arkansas","05",2
+,"Lyme disease, Total","11080","2022","2022","Louisiana","22",5
+,"Lyme disease, Total","11080","2022","2022","Oklahoma","40",0
+,"Lyme disease, Total","11080","2022","2022","Texas","48",23
+,"Lyme disease, Total","11080","2022","2022","Mountain","REGION8",75
+,"Lyme disease, Total","11080","2022","2022","Arizona","04",9
+,"Lyme disease, Total","11080","2022","2022","Colorado","08",10
+,"Lyme disease, Total","11080","2022","2022","Idaho","16",10
+,"Lyme disease, Total","11080","2022","2022","Montana","30",13
+,"Lyme disease, Total","11080","2022","2022","Nevada","32",10
+,"Lyme disease, Total","11080","2022","2022","New Mexico","35",3
+,"Lyme disease, Total","11080","2022","2022","Utah","49",16
+,"Lyme disease, Total","11080","2022","2022","Wyoming","56",4
+,"Lyme disease, Total","11080","2022","2022","Pacific","REGION9",168
+,"Lyme disease, Total","11080","2022","2022","Alaska","02",7
+,"Lyme disease, Total","11080","2022","2022","California","06",77
+,"Lyme disease, Total","11080","2022","2022","Hawaii","15",Not Reportable
+,"Lyme disease, Total","11080","2022","2022","Oregon","41",61
+,"Lyme disease, Total","11080","2022","2022","Washington","53",23
+,"Lyme disease, Total","11080","2022","2022","Territories","REGION10",0
+,"Lyme disease, Total","11080","2022","2022","American Samoa","60",Not Reportable
+,"Lyme disease, Total","11080","2022","2022","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Total","11080","2022","2022","Guam","66",0
+,"Lyme disease, Total","11080","2022","2022","Puerto Rico","72",Not Reportable
+,"Lyme disease, Total","11080","2022","2022","U.S. Virgin Islands","78",0
+,"Lyme disease, Total","11080","2022","2022","Non-U.S. Residents","REGION11",0
+,"Lyme disease, Confirmed","11081","2016","2016","United States","U.S.",26203
+,"Lyme disease, Confirmed","11081","2016","2016","New England","REGION1",4249
+,"Lyme disease, Confirmed","11081","2016","2016","Connecticut","09",1238
+,"Lyme disease, Confirmed","11081","2016","2016","Maine","23",1151
+,"Lyme disease, Confirmed","11081","2016","2016","Massachusetts","25",146
+,"Lyme disease, Confirmed","11081","2016","2016","New Hampshire","33",691
+,"Lyme disease, Confirmed","11081","2016","2016","Rhode Island","44",535
+,"Lyme disease, Confirmed","11081","2016","2016","Vermont","50",488
+,"Lyme disease, Confirmed","11081","2016","2016","Middle Atlantic","REGION2",14943
+,"Lyme disease, Confirmed","11081","2016","2016","New Jersey","34",3332
+,"Lyme disease, Confirmed","11081","2016","2016","New York (excluding New York City)","36888",2104
+,"Lyme disease, Confirmed","11081","2016","2016","New York City","75772",519
+,"Lyme disease, Confirmed","11081","2016","2016","Pennsylvania","42",8988
+,"Lyme disease, Confirmed","11081","2016","2016","East North Central","REGION3",2145
+,"Lyme disease, Confirmed","11081","2016","2016","Illinois","17",233
+,"Lyme disease, Confirmed","11081","2016","2016","Indiana","18",127
+,"Lyme disease, Confirmed","11081","2016","2016","Michigan","26",159
+,"Lyme disease, Confirmed","11081","2016","2016","Ohio","39",122
+,"Lyme disease, Confirmed","11081","2016","2016","Wisconsin","55",1504
+,"Lyme disease, Confirmed","11081","2016","2016","West North Central","REGION4",1424
+,"Lyme disease, Confirmed","11081","2016","2016","Iowa","19",76
+,"Lyme disease, Confirmed","11081","2016","2016","Kansas","20",16
+,"Lyme disease, Confirmed","11081","2016","2016","Minnesota","27",1304
+,"Lyme disease, Confirmed","11081","2016","2016","Missouri","29",1
+,"Lyme disease, Confirmed","11081","2016","2016","Nebraska","31",10
+,"Lyme disease, Confirmed","11081","2016","2016","North Dakota","38",9
+,"Lyme disease, Confirmed","11081","2016","2016","South Dakota","46",8
+,"Lyme disease, Confirmed","11081","2016","2016","South Atlantic","REGION5",3197
+,"Lyme disease, Confirmed","11081","2016","2016","Delaware","10",391
+,"Lyme disease, Confirmed","11081","2016","2016","District of Columbia","11",66
+,"Lyme disease, Confirmed","11081","2016","2016","Florida","12",132
+,"Lyme disease, Confirmed","11081","2016","2016","Georgia","13",4
+,"Lyme disease, Confirmed","11081","2016","2016","Maryland","24",1274
+,"Lyme disease, Confirmed","11081","2016","2016","North Carolina","37",32
+,"Lyme disease, Confirmed","11081","2016","2016","South Carolina","45",25
+,"Lyme disease, Confirmed","11081","2016","2016","Virginia","51",976
+,"Lyme disease, Confirmed","11081","2016","2016","West Virginia","54",297
+,"Lyme disease, Confirmed","11081","2016","2016","East South Central","REGION6",41
+,"Lyme disease, Confirmed","11081","2016","2016","Alabama","01",17
+,"Lyme disease, Confirmed","11081","2016","2016","Kentucky","21",16
+,"Lyme disease, Confirmed","11081","2016","2016","Mississippi","28",1
+,"Lyme disease, Confirmed","11081","2016","2016","Tennessee","47",7
+,"Lyme disease, Confirmed","11081","2016","2016","West South Central","REGION7",35
+,"Lyme disease, Confirmed","11081","2016","2016","Arkansas","05",0
+,"Lyme disease, Confirmed","11081","2016","2016","Louisiana","22",4
+,"Lyme disease, Confirmed","11081","2016","2016","Oklahoma","40",0
+,"Lyme disease, Confirmed","11081","2016","2016","Texas","48",31
+,"Lyme disease, Confirmed","11081","2016","2016","Mountain","REGION8",46
+,"Lyme disease, Confirmed","11081","2016","2016","Arizona","04",8
+,"Lyme disease, Confirmed","11081","2016","2016","Colorado","08",0
+,"Lyme disease, Confirmed","11081","2016","2016","Idaho","16",9
+,"Lyme disease, Confirmed","11081","2016","2016","Montana","30",12
+,"Lyme disease, Confirmed","11081","2016","2016","Nevada","32",4
+,"Lyme disease, Confirmed","11081","2016","2016","New Mexico","35",0
+,"Lyme disease, Confirmed","11081","2016","2016","Utah","49",12
+,"Lyme disease, Confirmed","11081","2016","2016","Wyoming","56",1
+,"Lyme disease, Confirmed","11081","2016","2016","Pacific","REGION9",123
+,"Lyme disease, Confirmed","11081","2016","2016","Alaska","02",6
+,"Lyme disease, Confirmed","11081","2016","2016","California","06",90
+,"Lyme disease, Confirmed","11081","2016","2016","Hawaii","15",Not Reportable
+,"Lyme disease, Confirmed","11081","2016","2016","Oregon","41",13
+,"Lyme disease, Confirmed","11081","2016","2016","Washington","53",14
+,"Lyme disease, Confirmed","11081","2016","2016","Territories","REGION10",0
+,"Lyme disease, Confirmed","11081","2016","2016","American Samoa","60",Not Reportable
+,"Lyme disease, Confirmed","11081","2016","2016","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Confirmed","11081","2016","2016","Guam","66",0
+,"Lyme disease, Confirmed","11081","2016","2016","Puerto Rico","72",Not Reportable
+,"Lyme disease, Confirmed","11081","2016","2016","U.S. Virgin Islands","78",0
+,"Lyme disease, Confirmed","11081","2016","2016","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Confirmed","11081","2017","2017","United States","U.S.",29513
+,"Lyme disease, Confirmed","11081","2017","2017","New England","REGION1",5323
+,"Lyme disease, Confirmed","11081","2017","2017","Connecticut","09",1381
+,"Lyme disease, Confirmed","11081","2017","2017","Maine","23",1424
+,"Lyme disease, Confirmed","11081","2017","2017","Massachusetts","25",321
+,"Lyme disease, Confirmed","11081","2017","2017","New Hampshire","33",956
+,"Lyme disease, Confirmed","11081","2017","2017","Rhode Island","44",595
+,"Lyme disease, Confirmed","11081","2017","2017","Vermont","50",646
+,"Lyme disease, Confirmed","11081","2017","2017","Middle Atlantic","REGION2",16381
+,"Lyme disease, Confirmed","11081","2017","2017","New Jersey","34",3629
+,"Lyme disease, Confirmed","11081","2017","2017","New York (excluding New York City)","36888",2906
+,"Lyme disease, Confirmed","11081","2017","2017","New York City","75772",596
+,"Lyme disease, Confirmed","11081","2017","2017","Pennsylvania","42",9250
+,"Lyme disease, Confirmed","11081","2017","2017","East North Central","REGION3",2533
+,"Lyme disease, Confirmed","11081","2017","2017","Illinois","17",218
+,"Lyme disease, Confirmed","11081","2017","2017","Indiana","18",92
+,"Lyme disease, Confirmed","11081","2017","2017","Michigan","26",196
+,"Lyme disease, Confirmed","11081","2017","2017","Ohio","39",233
+,"Lyme disease, Confirmed","11081","2017","2017","Wisconsin","55",1794
+,"Lyme disease, Confirmed","11081","2017","2017","West North Central","REGION4",1557
+,"Lyme disease, Confirmed","11081","2017","2017","Iowa","19",112
+,"Lyme disease, Confirmed","11081","2017","2017","Kansas","20",13
+,"Lyme disease, Confirmed","11081","2017","2017","Minnesota","27",1408
+,"Lyme disease, Confirmed","11081","2017","2017","Missouri","29",2
+,"Lyme disease, Confirmed","11081","2017","2017","Nebraska","31",6
+,"Lyme disease, Confirmed","11081","2017","2017","North Dakota","38",12
+,"Lyme disease, Confirmed","11081","2017","2017","South Dakota","46",4
+,"Lyme disease, Confirmed","11081","2017","2017","South Atlantic","REGION5",3436
+,"Lyme disease, Confirmed","11081","2017","2017","Delaware","10",421
+,"Lyme disease, Confirmed","11081","2017","2017","District of Columbia","11",62
+,"Lyme disease, Confirmed","11081","2017","2017","Florida","12",124
+,"Lyme disease, Confirmed","11081","2017","2017","Georgia","13",8
+,"Lyme disease, Confirmed","11081","2017","2017","Maryland","24",1194
+,"Lyme disease, Confirmed","11081","2017","2017","North Carolina","37",70
+,"Lyme disease, Confirmed","11081","2017","2017","South Carolina","45",13
+,"Lyme disease, Confirmed","11081","2017","2017","Virginia","51",1041
+,"Lyme disease, Confirmed","11081","2017","2017","West Virginia","54",503
+,"Lyme disease, Confirmed","11081","2017","2017","East South Central","REGION6",47
+,"Lyme disease, Confirmed","11081","2017","2017","Alabama","01",25
+,"Lyme disease, Confirmed","11081","2017","2017","Kentucky","21",6
+,"Lyme disease, Confirmed","11081","2017","2017","Mississippi","28",1
+,"Lyme disease, Confirmed","11081","2017","2017","Tennessee","47",15
+,"Lyme disease, Confirmed","11081","2017","2017","West South Central","REGION7",41
+,"Lyme disease, Confirmed","11081","2017","2017","Arkansas","05",2
+,"Lyme disease, Confirmed","11081","2017","2017","Louisiana","22",8
+,"Lyme disease, Confirmed","11081","2017","2017","Oklahoma","40",0
+,"Lyme disease, Confirmed","11081","2017","2017","Texas","48",31
+,"Lyme disease, Confirmed","11081","2017","2017","Mountain","REGION8",64
+,"Lyme disease, Confirmed","11081","2017","2017","Arizona","04",18
+,"Lyme disease, Confirmed","11081","2017","2017","Colorado","08",4
+,"Lyme disease, Confirmed","11081","2017","2017","Idaho","16",15
+,"Lyme disease, Confirmed","11081","2017","2017","Montana","30",4
+,"Lyme disease, Confirmed","11081","2017","2017","Nevada","32",7
+,"Lyme disease, Confirmed","11081","2017","2017","New Mexico","35",3
+,"Lyme disease, Confirmed","11081","2017","2017","Utah","49",10
+,"Lyme disease, Confirmed","11081","2017","2017","Wyoming","56",3
+,"Lyme disease, Confirmed","11081","2017","2017","Pacific","REGION9",131
+,"Lyme disease, Confirmed","11081","2017","2017","Alaska","02",8
+,"Lyme disease, Confirmed","11081","2017","2017","California","06",84
+,"Lyme disease, Confirmed","11081","2017","2017","Hawaii","15",Not Reportable
+,"Lyme disease, Confirmed","11081","2017","2017","Oregon","41",13
+,"Lyme disease, Confirmed","11081","2017","2017","Washington","53",26
+,"Lyme disease, Confirmed","11081","2017","2017","Territories","REGION10",0
+,"Lyme disease, Confirmed","11081","2017","2017","American Samoa","60",Not Reportable
+,"Lyme disease, Confirmed","11081","2017","2017","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Confirmed","11081","2017","2017","Guam","66",0
+,"Lyme disease, Confirmed","11081","2017","2017","Puerto Rico","72",Not Reportable
+,"Lyme disease, Confirmed","11081","2017","2017","U.S. Virgin Islands","78",0
+,"Lyme disease, Confirmed","11081","2017","2017","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Confirmed","11081","2018","2018","United States","U.S.",23558
+,"Lyme disease, Confirmed","11081","2018","2018","New England","REGION1",4328
+,"Lyme disease, Confirmed","11081","2018","2018","Connecticut","09",1268
+,"Lyme disease, Confirmed","11081","2018","2018","Maine","23",1111
+,"Lyme disease, Confirmed","11081","2018","2018","Massachusetts","25",13
+,"Lyme disease, Confirmed","11081","2018","2018","New Hampshire","33",927
+,"Lyme disease, Confirmed","11081","2018","2018","Rhode Island","44",661
+,"Lyme disease, Confirmed","11081","2018","2018","Vermont","50",348
+,"Lyme disease, Confirmed","11081","2018","2018","Middle Atlantic","REGION2",13242
+,"Lyme disease, Confirmed","11081","2018","2018","New Jersey","34",2876
+,"Lyme disease, Confirmed","11081","2018","2018","New York (excluding New York City)","36888",2076
+,"Lyme disease, Confirmed","11081","2018","2018","New York City","75772",370
+,"Lyme disease, Confirmed","11081","2018","2018","Pennsylvania","42",7920
+,"Lyme disease, Confirmed","11081","2018","2018","East North Central","REGION3",1809
+,"Lyme disease, Confirmed","11081","2018","2018","Illinois","17",189
+,"Lyme disease, Confirmed","11081","2018","2018","Indiana","18",72
+,"Lyme disease, Confirmed","11081","2018","2018","Michigan","26",184
+,"Lyme disease, Confirmed","11081","2018","2018","Ohio","39",243
+,"Lyme disease, Confirmed","11081","2018","2018","Wisconsin","55",1121
+,"Lyme disease, Confirmed","11081","2018","2018","West North Central","REGION4",1078
+,"Lyme disease, Confirmed","11081","2018","2018","Iowa","19",91
+,"Lyme disease, Confirmed","11081","2018","2018","Kansas","20",8
+,"Lyme disease, Confirmed","11081","2018","2018","Minnesota","27",950
+,"Lyme disease, Confirmed","11081","2018","2018","Missouri","29",3
+,"Lyme disease, Confirmed","11081","2018","2018","Nebraska","31",8
+,"Lyme disease, Confirmed","11081","2018","2018","North Dakota","38",14
+,"Lyme disease, Confirmed","11081","2018","2018","South Dakota","46",4
+,"Lyme disease, Confirmed","11081","2018","2018","South Atlantic","REGION5",2921
+,"Lyme disease, Confirmed","11081","2018","2018","Delaware","10",505
+,"Lyme disease, Confirmed","11081","2018","2018","District of Columbia","11",57
+,"Lyme disease, Confirmed","11081","2018","2018","Florida","12",98
+,"Lyme disease, Confirmed","11081","2018","2018","Georgia","13",4
+,"Lyme disease, Confirmed","11081","2018","2018","Maryland","24",894
+,"Lyme disease, Confirmed","11081","2018","2018","North Carolina","37",56
+,"Lyme disease, Confirmed","11081","2018","2018","South Carolina","45",9
+,"Lyme disease, Confirmed","11081","2018","2018","Virginia","51",744
+,"Lyme disease, Confirmed","11081","2018","2018","West Virginia","54",554
+,"Lyme disease, Confirmed","11081","2018","2018","East South Central","REGION6",37
+,"Lyme disease, Confirmed","11081","2018","2018","Alabama","01",20
+,"Lyme disease, Confirmed","11081","2018","2018","Kentucky","21",4
+,"Lyme disease, Confirmed","11081","2018","2018","Mississippi","28",1
+,"Lyme disease, Confirmed","11081","2018","2018","Tennessee","47",12
+,"Lyme disease, Confirmed","11081","2018","2018","West South Central","REGION7",22
+,"Lyme disease, Confirmed","11081","2018","2018","Arkansas","05",0
+,"Lyme disease, Confirmed","11081","2018","2018","Louisiana","22",2
+,"Lyme disease, Confirmed","11081","2018","2018","Oklahoma","40",0
+,"Lyme disease, Confirmed","11081","2018","2018","Texas","48",20
+,"Lyme disease, Confirmed","11081","2018","2018","Mountain","REGION8",36
+,"Lyme disease, Confirmed","11081","2018","2018","Arizona","04",7
+,"Lyme disease, Confirmed","11081","2018","2018","Colorado","08",3
+,"Lyme disease, Confirmed","11081","2018","2018","Idaho","16",5
+,"Lyme disease, Confirmed","11081","2018","2018","Montana","30",5
+,"Lyme disease, Confirmed","11081","2018","2018","Nevada","32",5
+,"Lyme disease, Confirmed","11081","2018","2018","New Mexico","35",0
+,"Lyme disease, Confirmed","11081","2018","2018","Utah","49",11
+,"Lyme disease, Confirmed","11081","2018","2018","Wyoming","56",0
+,"Lyme disease, Confirmed","11081","2018","2018","Pacific","REGION9",85
+,"Lyme disease, Confirmed","11081","2018","2018","Alaska","02",8
+,"Lyme disease, Confirmed","11081","2018","2018","California","06",62
+,"Lyme disease, Confirmed","11081","2018","2018","Hawaii","15",Not Reportable
+,"Lyme disease, Confirmed","11081","2018","2018","Oregon","41",7
+,"Lyme disease, Confirmed","11081","2018","2018","Washington","53",8
+,"Lyme disease, Confirmed","11081","2018","2018","Territories","REGION10",1
+,"Lyme disease, Confirmed","11081","2018","2018","American Samoa","60",Not Reportable
+,"Lyme disease, Confirmed","11081","2018","2018","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Confirmed","11081","2018","2018","Guam","66",1
+,"Lyme disease, Confirmed","11081","2018","2018","Puerto Rico","72",Not Reportable
+,"Lyme disease, Confirmed","11081","2018","2018","U.S. Virgin Islands","78",0
+,"Lyme disease, Confirmed","11081","2018","2018","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Confirmed","11081","2019","2019","United States","U.S.",23453
+,"Lyme disease, Confirmed","11081","2019","2019","New England","REGION1",4769
+,"Lyme disease, Confirmed","11081","2019","2019","Connecticut","09",795
+,"Lyme disease, Confirmed","11081","2019","2019","Maine","23",1629
+,"Lyme disease, Confirmed","11081","2019","2019","Massachusetts","25",6
+,"Lyme disease, Confirmed","11081","2019","2019","New Hampshire","33",1106
+,"Lyme disease, Confirmed","11081","2019","2019","Rhode Island","44",527
+,"Lyme disease, Confirmed","11081","2019","2019","Vermont","50",706
+,"Lyme disease, Confirmed","11081","2019","2019","Middle Atlantic","REGION2",12010
+,"Lyme disease, Confirmed","11081","2019","2019","New Jersey","34",2400
+,"Lyme disease, Confirmed","11081","2019","2019","New York (excluding New York City)","36888",2450
+,"Lyme disease, Confirmed","11081","2019","2019","New York City","75772",397
+,"Lyme disease, Confirmed","11081","2019","2019","Pennsylvania","42",6763
+,"Lyme disease, Confirmed","11081","2019","2019","East North Central","REGION3",2227
+,"Lyme disease, Confirmed","11081","2019","2019","Illinois","17",242
+,"Lyme disease, Confirmed","11081","2019","2019","Indiana","18",102
+,"Lyme disease, Confirmed","11081","2019","2019","Michigan","26",276
+,"Lyme disease, Confirmed","11081","2019","2019","Ohio","39",388
+,"Lyme disease, Confirmed","11081","2019","2019","Wisconsin","55",1219
+,"Lyme disease, Confirmed","11081","2019","2019","West North Central","REGION4",1025
+,"Lyme disease, Confirmed","11081","2019","2019","Iowa","19",70
+,"Lyme disease, Confirmed","11081","2019","2019","Kansas","20",13
+,"Lyme disease, Confirmed","11081","2019","2019","Minnesota","27",915
+,"Lyme disease, Confirmed","11081","2019","2019","Missouri","29",2
+,"Lyme disease, Confirmed","11081","2019","2019","Nebraska","31",4
+,"Lyme disease, Confirmed","11081","2019","2019","North Dakota","38",14
+,"Lyme disease, Confirmed","11081","2019","2019","South Dakota","46",7
+,"Lyme disease, Confirmed","11081","2019","2019","South Atlantic","REGION5",3160
+,"Lyme disease, Confirmed","11081","2019","2019","Delaware","10",619
+,"Lyme disease, Confirmed","11081","2019","2019","District of Columbia","11",57
+,"Lyme disease, Confirmed","11081","2019","2019","Florida","12",78
+,"Lyme disease, Confirmed","11081","2019","2019","Georgia","13",2
+,"Lyme disease, Confirmed","11081","2019","2019","Maryland","24",804
+,"Lyme disease, Confirmed","11081","2019","2019","North Carolina","37",92
+,"Lyme disease, Confirmed","11081","2019","2019","South Carolina","45",17
+,"Lyme disease, Confirmed","11081","2019","2019","Virginia","51",788
+,"Lyme disease, Confirmed","11081","2019","2019","West Virginia","54",703
+,"Lyme disease, Confirmed","11081","2019","2019","East South Central","REGION6",83
+,"Lyme disease, Confirmed","11081","2019","2019","Alabama","01",44
+,"Lyme disease, Confirmed","11081","2019","2019","Kentucky","21",12
+,"Lyme disease, Confirmed","11081","2019","2019","Mississippi","28",4
+,"Lyme disease, Confirmed","11081","2019","2019","Tennessee","47",23
+,"Lyme disease, Confirmed","11081","2019","2019","West South Central","REGION7",28
+,"Lyme disease, Confirmed","11081","2019","2019","Arkansas","05",5
+,"Lyme disease, Confirmed","11081","2019","2019","Louisiana","22",8
+,"Lyme disease, Confirmed","11081","2019","2019","Oklahoma","40",0
+,"Lyme disease, Confirmed","11081","2019","2019","Texas","48",15
+,"Lyme disease, Confirmed","11081","2019","2019","Mountain","REGION8",40
+,"Lyme disease, Confirmed","11081","2019","2019","Arizona","04",6
+,"Lyme disease, Confirmed","11081","2019","2019","Colorado","08",8
+,"Lyme disease, Confirmed","11081","2019","2019","Idaho","16",5
+,"Lyme disease, Confirmed","11081","2019","2019","Montana","30",6
+,"Lyme disease, Confirmed","11081","2019","2019","Nevada","32",4
+,"Lyme disease, Confirmed","11081","2019","2019","New Mexico","35",4
+,"Lyme disease, Confirmed","11081","2019","2019","Utah","49",5
+,"Lyme disease, Confirmed","11081","2019","2019","Wyoming","56",2
+,"Lyme disease, Confirmed","11081","2019","2019","Pacific","REGION9",111
+,"Lyme disease, Confirmed","11081","2019","2019","Alaska","02",1
+,"Lyme disease, Confirmed","11081","2019","2019","California","06",82
+,"Lyme disease, Confirmed","11081","2019","2019","Hawaii","15",Not Reportable
+,"Lyme disease, Confirmed","11081","2019","2019","Oregon","41",10
+,"Lyme disease, Confirmed","11081","2019","2019","Washington","53",18
+,"Lyme disease, Confirmed","11081","2019","2019","Territories","REGION10",0
+,"Lyme disease, Confirmed","11081","2019","2019","American Samoa","60",Not Reportable
+,"Lyme disease, Confirmed","11081","2019","2019","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Confirmed","11081","2019","2019","Guam","66",0
+,"Lyme disease, Confirmed","11081","2019","2019","Puerto Rico","72",Not Reportable
+,"Lyme disease, Confirmed","11081","2019","2019","U.S. Virgin Islands","78",0
+,"Lyme disease, Confirmed","11081","2019","2019","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Confirmed","11081","2020","2020","United States","U.S.",12123
+,"Lyme disease, Confirmed","11081","2020","2020","New England","REGION1",2040
+,"Lyme disease, Confirmed","11081","2020","2020","Connecticut","09",399
+,"Lyme disease, Confirmed","11081","2020","2020","Maine","23",824
+,"Lyme disease, Confirmed","11081","2020","2020","Massachusetts","25",100
+,"Lyme disease, Confirmed","11081","2020","2020","New Hampshire","33",172
+,"Lyme disease, Confirmed","11081","2020","2020","Rhode Island","44",507
+,"Lyme disease, Confirmed","11081","2020","2020","Vermont","50",38
+,"Lyme disease, Confirmed","11081","2020","2020","Middle Atlantic","REGION2",5848
+,"Lyme disease, Confirmed","11081","2020","2020","New Jersey","34",1798
+,"Lyme disease, Confirmed","11081","2020","2020","New York (excluding New York City)","36888",1068
+,"Lyme disease, Confirmed","11081","2020","2020","New York City","75772",341
+,"Lyme disease, Confirmed","11081","2020","2020","Pennsylvania","42",2641
+,"Lyme disease, Confirmed","11081","2020","2020","East North Central","REGION3",1646
+,"Lyme disease, Confirmed","11081","2020","2020","Illinois","17",169
+,"Lyme disease, Confirmed","11081","2020","2020","Indiana","18",111
+,"Lyme disease, Confirmed","11081","2020","2020","Michigan","26",266
+,"Lyme disease, Confirmed","11081","2020","2020","Ohio","39",372
+,"Lyme disease, Confirmed","11081","2020","2020","Wisconsin","55",728
+,"Lyme disease, Confirmed","11081","2020","2020","West North Central","REGION4",82
+,"Lyme disease, Confirmed","11081","2020","2020","Iowa","19",55
+,"Lyme disease, Confirmed","11081","2020","2020","Kansas","20",11
+,"Lyme disease, Confirmed","11081","2020","2020","Minnesota","27",0
+,"Lyme disease, Confirmed","11081","2020","2020","Missouri","29",0
+,"Lyme disease, Confirmed","11081","2020","2020","Nebraska","31",4
+,"Lyme disease, Confirmed","11081","2020","2020","North Dakota","38",10
+,"Lyme disease, Confirmed","11081","2020","2020","South Dakota","46",2
+,"Lyme disease, Confirmed","11081","2020","2020","South Atlantic","REGION5",2412
+,"Lyme disease, Confirmed","11081","2020","2020","Delaware","10",348
+,"Lyme disease, Confirmed","11081","2020","2020","District of Columbia","11",78
+,"Lyme disease, Confirmed","11081","2020","2020","Florida","12",65
+,"Lyme disease, Confirmed","11081","2020","2020","Georgia","13",5
+,"Lyme disease, Confirmed","11081","2020","2020","Maryland","24",524
+,"Lyme disease, Confirmed","11081","2020","2020","North Carolina","37",104
+,"Lyme disease, Confirmed","11081","2020","2020","South Carolina","45",22
+,"Lyme disease, Confirmed","11081","2020","2020","Virginia","51",376
+,"Lyme disease, Confirmed","11081","2020","2020","West Virginia","54",890
+,"Lyme disease, Confirmed","11081","2020","2020","East South Central","REGION6",35
+,"Lyme disease, Confirmed","11081","2020","2020","Alabama","01",9
+,"Lyme disease, Confirmed","11081","2020","2020","Kentucky","21",11
+,"Lyme disease, Confirmed","11081","2020","2020","Mississippi","28",0
+,"Lyme disease, Confirmed","11081","2020","2020","Tennessee","47",15
+,"Lyme disease, Confirmed","11081","2020","2020","West South Central","REGION7",10
+,"Lyme disease, Confirmed","11081","2020","2020","Arkansas","05",1
+,"Lyme disease, Confirmed","11081","2020","2020","Louisiana","22",1
+,"Lyme disease, Confirmed","11081","2020","2020","Oklahoma","40",0
+,"Lyme disease, Confirmed","11081","2020","2020","Texas","48",8
+,"Lyme disease, Confirmed","11081","2020","2020","Mountain","REGION8",11
+,"Lyme disease, Confirmed","11081","2020","2020","Arizona","04",1
+,"Lyme disease, Confirmed","11081","2020","2020","Colorado","08",0
+,"Lyme disease, Confirmed","11081","2020","2020","Idaho","16",2
+,"Lyme disease, Confirmed","11081","2020","2020","Montana","30",3
+,"Lyme disease, Confirmed","11081","2020","2020","Nevada","32",0
+,"Lyme disease, Confirmed","11081","2020","2020","New Mexico","35",0
+,"Lyme disease, Confirmed","11081","2020","2020","Utah","49",5
+,"Lyme disease, Confirmed","11081","2020","2020","Wyoming","56",0
+,"Lyme disease, Confirmed","11081","2020","2020","Pacific","REGION9",39
+,"Lyme disease, Confirmed","11081","2020","2020","Alaska","02",0
+,"Lyme disease, Confirmed","11081","2020","2020","California","06",26
+,"Lyme disease, Confirmed","11081","2020","2020","Hawaii","15",Not Reportable
+,"Lyme disease, Confirmed","11081","2020","2020","Oregon","41",5
+,"Lyme disease, Confirmed","11081","2020","2020","Washington","53",8
+,"Lyme disease, Confirmed","11081","2020","2020","Territories","REGION10",0
+,"Lyme disease, Confirmed","11081","2020","2020","American Samoa","60",Not Reportable
+,"Lyme disease, Confirmed","11081","2020","2020","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Confirmed","11081","2020","2020","Guam","66",0
+,"Lyme disease, Confirmed","11081","2020","2020","Puerto Rico","72",Not Reportable
+,"Lyme disease, Confirmed","11081","2020","2020","U.S. Virgin Islands","78",0
+,"Lyme disease, Confirmed","11081","2020","2020","Non-U.S. Residents","REGION11",0
+,"Lyme disease, Confirmed","11081","2021","2021","United States","U.S.",16211
+,"Lyme disease, Confirmed","11081","2021","2021","New England","REGION1",2446
+,"Lyme disease, Confirmed","11081","2021","2021","Connecticut","09",392
+,"Lyme disease, Confirmed","11081","2021","2021","Maine","23",1144
+,"Lyme disease, Confirmed","11081","2021","2021","Massachusetts","25",4
+,"Lyme disease, Confirmed","11081","2021","2021","New Hampshire","33",226
+,"Lyme disease, Confirmed","11081","2021","2021","Rhode Island","44",572
+,"Lyme disease, Confirmed","11081","2021","2021","Vermont","50",108
+,"Lyme disease, Confirmed","11081","2021","2021","Middle Atlantic","REGION2",6734
+,"Lyme disease, Confirmed","11081","2021","2021","New Jersey","34",2469
+,"Lyme disease, Confirmed","11081","2021","2021","New York (excluding New York City)","36888",1504
+,"Lyme disease, Confirmed","11081","2021","2021","New York City","75772",428
+,"Lyme disease, Confirmed","11081","2021","2021","Pennsylvania","42",2333
+,"Lyme disease, Confirmed","11081","2021","2021","East North Central","REGION3",2746
+,"Lyme disease, Confirmed","11081","2021","2021","Illinois","17",324
+,"Lyme disease, Confirmed","11081","2021","2021","Indiana","18",164
+,"Lyme disease, Confirmed","11081","2021","2021","Michigan","26",460
+,"Lyme disease, Confirmed","11081","2021","2021","Ohio","39",561
+,"Lyme disease, Confirmed","11081","2021","2021","Wisconsin","55",1237
+,"Lyme disease, Confirmed","11081","2021","2021","West North Central","REGION4",1152
+,"Lyme disease, Confirmed","11081","2021","2021","Iowa","19",87
+,"Lyme disease, Confirmed","11081","2021","2021","Kansas","20",6
+,"Lyme disease, Confirmed","11081","2021","2021","Minnesota","27",1033
+,"Lyme disease, Confirmed","11081","2021","2021","Missouri","29",1
+,"Lyme disease, Confirmed","11081","2021","2021","Nebraska","31",6
+,"Lyme disease, Confirmed","11081","2021","2021","North Dakota","38",13
+,"Lyme disease, Confirmed","11081","2021","2021","South Dakota","46",6
+,"Lyme disease, Confirmed","11081","2021","2021","South Atlantic","REGION5",2887
+,"Lyme disease, Confirmed","11081","2021","2021","Delaware","10",59
+,"Lyme disease, Confirmed","11081","2021","2021","District of Columbia","11",53
+,"Lyme disease, Confirmed","11081","2021","2021","Florida","12",109
+,"Lyme disease, Confirmed","11081","2021","2021","Georgia","13",9
+,"Lyme disease, Confirmed","11081","2021","2021","Maryland","24",560
+,"Lyme disease, Confirmed","11081","2021","2021","North Carolina","37",149
+,"Lyme disease, Confirmed","11081","2021","2021","South Carolina","45",46
+,"Lyme disease, Confirmed","11081","2021","2021","Virginia","51",468
+,"Lyme disease, Confirmed","11081","2021","2021","West Virginia","54",1434
+,"Lyme disease, Confirmed","11081","2021","2021","East South Central","REGION6",68
+,"Lyme disease, Confirmed","11081","2021","2021","Alabama","01",24
+,"Lyme disease, Confirmed","11081","2021","2021","Kentucky","21",7
+,"Lyme disease, Confirmed","11081","2021","2021","Mississippi","28",1
+,"Lyme disease, Confirmed","11081","2021","2021","Tennessee","47",36
+,"Lyme disease, Confirmed","11081","2021","2021","West South Central","REGION7",20
+,"Lyme disease, Confirmed","11081","2021","2021","Arkansas","05",0
+,"Lyme disease, Confirmed","11081","2021","2021","Louisiana","22",0
+,"Lyme disease, Confirmed","11081","2021","2021","Oklahoma","40",0
+,"Lyme disease, Confirmed","11081","2021","2021","Texas","48",20
+,"Lyme disease, Confirmed","11081","2021","2021","Mountain","REGION8",39
+,"Lyme disease, Confirmed","11081","2021","2021","Arizona","04",3
+,"Lyme disease, Confirmed","11081","2021","2021","Colorado","08",0
+,"Lyme disease, Confirmed","11081","2021","2021","Idaho","16",5
+,"Lyme disease, Confirmed","11081","2021","2021","Montana","30",8
+,"Lyme disease, Confirmed","11081","2021","2021","Nevada","32",8
+,"Lyme disease, Confirmed","11081","2021","2021","New Mexico","35",2
+,"Lyme disease, Confirmed","11081","2021","2021","Utah","49",13
+,"Lyme disease, Confirmed","11081","2021","2021","Wyoming","56",0
+,"Lyme disease, Confirmed","11081","2021","2021","Pacific","REGION9",119
+,"Lyme disease, Confirmed","11081","2021","2021","Alaska","02",0
+,"Lyme disease, Confirmed","11081","2021","2021","California","06",78
+,"Lyme disease, Confirmed","11081","2021","2021","Hawaii","15",Not Reportable
+,"Lyme disease, Confirmed","11081","2021","2021","Oregon","41",15
+,"Lyme disease, Confirmed","11081","2021","2021","Washington","53",26
+,"Lyme disease, Confirmed","11081","2021","2021","Territories","REGION10",1
+,"Lyme disease, Confirmed","11081","2021","2021","American Samoa","60",Not Reportable
+,"Lyme disease, Confirmed","11081","2021","2021","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Confirmed","11081","2021","2021","Guam","66",0
+,"Lyme disease, Confirmed","11081","2021","2021","Puerto Rico","72",Not Reportable
+,"Lyme disease, Confirmed","11081","2021","2021","U.S. Virgin Islands","78",1
+,"Lyme disease, Confirmed","11081","2021","2021","Non-U.S. Residents","REGION11",0
+,"Lyme disease, Confirmed","11081","2022","2022","United States","U.S.",2066
+,"Lyme disease, Confirmed","11081","2022","2022","New England","REGION1",0
+,"Lyme disease, Confirmed","11081","2022","2022","Connecticut","09",0
+,"Lyme disease, Confirmed","11081","2022","2022","Maine","23",0
+,"Lyme disease, Confirmed","11081","2022","2022","Massachusetts","25",0
+,"Lyme disease, Confirmed","11081","2022","2022","New Hampshire","33",0
+,"Lyme disease, Confirmed","11081","2022","2022","Rhode Island","44",0
+,"Lyme disease, Confirmed","11081","2022","2022","Vermont","50",0
+,"Lyme disease, Confirmed","11081","2022","2022","Middle Atlantic","REGION2",0
+,"Lyme disease, Confirmed","11081","2022","2022","New Jersey","34",0
+,"Lyme disease, Confirmed","11081","2022","2022","New York (excluding New York City)","36888",0
+,"Lyme disease, Confirmed","11081","2022","2022","New York City","75772",0
+,"Lyme disease, Confirmed","11081","2022","2022","Pennsylvania","42",0
+,"Lyme disease, Confirmed","11081","2022","2022","East North Central","REGION3",1271
+,"Lyme disease, Confirmed","11081","2022","2022","Illinois","17",209
+,"Lyme disease, Confirmed","11081","2022","2022","Indiana","18",160
+,"Lyme disease, Confirmed","11081","2022","2022","Michigan","26",527
+,"Lyme disease, Confirmed","11081","2022","2022","Ohio","39",375
+,"Lyme disease, Confirmed","11081","2022","2022","Wisconsin","55",0
+,"Lyme disease, Confirmed","11081","2022","2022","West North Central","REGION4",193
+,"Lyme disease, Confirmed","11081","2022","2022","Iowa","19",147
+,"Lyme disease, Confirmed","11081","2022","2022","Kansas","20",3
+,"Lyme disease, Confirmed","11081","2022","2022","Minnesota","27",0
+,"Lyme disease, Confirmed","11081","2022","2022","Missouri","29",4
+,"Lyme disease, Confirmed","11081","2022","2022","Nebraska","31",8
+,"Lyme disease, Confirmed","11081","2022","2022","North Dakota","38",20
+,"Lyme disease, Confirmed","11081","2022","2022","South Dakota","46",11
+,"Lyme disease, Confirmed","11081","2022","2022","South Atlantic","REGION5",406
+,"Lyme disease, Confirmed","11081","2022","2022","Delaware","10",0
+,"Lyme disease, Confirmed","11081","2022","2022","District of Columbia","11",0
+,"Lyme disease, Confirmed","11081","2022","2022","Florida","12",101
+,"Lyme disease, Confirmed","11081","2022","2022","Georgia","13",18
+,"Lyme disease, Confirmed","11081","2022","2022","Maryland","24",0
+,"Lyme disease, Confirmed","11081","2022","2022","North Carolina","37",251
+,"Lyme disease, Confirmed","11081","2022","2022","South Carolina","45",36
+,"Lyme disease, Confirmed","11081","2022","2022","Virginia","51",0
+,"Lyme disease, Confirmed","11081","2022","2022","West Virginia","54",0
+,"Lyme disease, Confirmed","11081","2022","2022","East South Central","REGION6",39
+,"Lyme disease, Confirmed","11081","2022","2022","Alabama","01",15
+,"Lyme disease, Confirmed","11081","2022","2022","Kentucky","21",8
+,"Lyme disease, Confirmed","11081","2022","2022","Mississippi","28",1
+,"Lyme disease, Confirmed","11081","2022","2022","Tennessee","47",15
+,"Lyme disease, Confirmed","11081","2022","2022","West South Central","REGION7",26
+,"Lyme disease, Confirmed","11081","2022","2022","Arkansas","05",2
+,"Lyme disease, Confirmed","11081","2022","2022","Louisiana","22",3
+,"Lyme disease, Confirmed","11081","2022","2022","Oklahoma","40",0
+,"Lyme disease, Confirmed","11081","2022","2022","Texas","48",21
+,"Lyme disease, Confirmed","11081","2022","2022","Mountain","REGION8",44
+,"Lyme disease, Confirmed","11081","2022","2022","Arizona","04",8
+,"Lyme disease, Confirmed","11081","2022","2022","Colorado","08",6
+,"Lyme disease, Confirmed","11081","2022","2022","Idaho","16",7
+,"Lyme disease, Confirmed","11081","2022","2022","Montana","30",12
+,"Lyme disease, Confirmed","11081","2022","2022","Nevada","32",4
+,"Lyme disease, Confirmed","11081","2022","2022","New Mexico","35",1
+,"Lyme disease, Confirmed","11081","2022","2022","Utah","49",5
+,"Lyme disease, Confirmed","11081","2022","2022","Wyoming","56",1
+,"Lyme disease, Confirmed","11081","2022","2022","Pacific","REGION9",87
+,"Lyme disease, Confirmed","11081","2022","2022","Alaska","02",4
+,"Lyme disease, Confirmed","11081","2022","2022","California","06",52
+,"Lyme disease, Confirmed","11081","2022","2022","Hawaii","15",Not Reportable
+,"Lyme disease, Confirmed","11081","2022","2022","Oregon","41",8
+,"Lyme disease, Confirmed","11081","2022","2022","Washington","53",23
+,"Lyme disease, Confirmed","11081","2022","2022","Territories","REGION10",0
+,"Lyme disease, Confirmed","11081","2022","2022","American Samoa","60",Not Reportable
+,"Lyme disease, Confirmed","11081","2022","2022","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Confirmed","11081","2022","2022","Guam","66",0
+,"Lyme disease, Confirmed","11081","2022","2022","Puerto Rico","72",Not Reportable
+,"Lyme disease, Confirmed","11081","2022","2022","U.S. Virgin Islands","78",0
+,"Lyme disease, Confirmed","11081","2022","2022","Non-U.S. Residents","REGION11",0
+,"Lyme disease, Probable","11082","2016","2016","United States","U.S.",10226
+,"Lyme disease, Probable","11082","2016","2016","New England","REGION1",1739
+,"Lyme disease, Probable","11082","2016","2016","Connecticut","09",510
+,"Lyme disease, Probable","11082","2016","2016","Maine","23",336
+,"Lyme disease, Probable","11082","2016","2016","Massachusetts","25",52
+,"Lyme disease, Probable","11082","2016","2016","New Hampshire","33",200
+,"Lyme disease, Probable","11082","2016","2016","Rhode Island","44",368
+,"Lyme disease, Probable","11082","2016","2016","Vermont","50",273
+,"Lyme disease, Probable","11082","2016","2016","Middle Atlantic","REGION2",4732
+,"Lyme disease, Probable","11082","2016","2016","New Jersey","34",1018
+,"Lyme disease, Probable","11082","2016","2016","New York (excluding New York City)","36888",832
+,"Lyme disease, Probable","11082","2016","2016","New York City","75772",427
+,"Lyme disease, Probable","11082","2016","2016","Pennsylvania","42",2455
+,"Lyme disease, Probable","11082","2016","2016","East North Central","REGION3",920
+,"Lyme disease, Probable","11082","2016","2016","Illinois","17",4
+,"Lyme disease, Probable","11082","2016","2016","Indiana","18",25
+,"Lyme disease, Probable","11082","2016","2016","Michigan","26",62
+,"Lyme disease, Probable","11082","2016","2016","Ohio","39",38
+,"Lyme disease, Probable","11082","2016","2016","Wisconsin","55",791
+,"Lyme disease, Probable","11082","2016","2016","West North Central","REGION4",1040
+,"Lyme disease, Probable","11082","2016","2016","Iowa","19",156
+,"Lyme disease, Probable","11082","2016","2016","Kansas","20",23
+,"Lyme disease, Probable","11082","2016","2016","Minnesota","27",822
+,"Lyme disease, Probable","11082","2016","2016","Missouri","29",9
+,"Lyme disease, Probable","11082","2016","2016","Nebraska","31",4
+,"Lyme disease, Probable","11082","2016","2016","North Dakota","38",23
+,"Lyme disease, Probable","11082","2016","2016","South Dakota","46",3
+,"Lyme disease, Probable","11082","2016","2016","South Atlantic","REGION5",1539
+,"Lyme disease, Probable","11082","2016","2016","Delaware","10",115
+,"Lyme disease, Probable","11082","2016","2016","District of Columbia","11",37
+,"Lyme disease, Probable","11082","2016","2016","Florida","12",84
+,"Lyme disease, Probable","11082","2016","2016","Georgia","13",0
+,"Lyme disease, Probable","11082","2016","2016","Maryland","24",592
+,"Lyme disease, Probable","11082","2016","2016","North Carolina","37",240
+,"Lyme disease, Probable","11082","2016","2016","South Carolina","45",26
+,"Lyme disease, Probable","11082","2016","2016","Virginia","51",374
+,"Lyme disease, Probable","11082","2016","2016","West Virginia","54",71
+,"Lyme disease, Probable","11082","2016","2016","East South Central","REGION6",56
+,"Lyme disease, Probable","11082","2016","2016","Alabama","01",21
+,"Lyme disease, Probable","11082","2016","2016","Kentucky","21",17
+,"Lyme disease, Probable","11082","2016","2016","Mississippi","28",0
+,"Lyme disease, Probable","11082","2016","2016","Tennessee","47",18
+,"Lyme disease, Probable","11082","2016","2016","West South Central","REGION7",45
+,"Lyme disease, Probable","11082","2016","2016","Arkansas","05",2
+,"Lyme disease, Probable","11082","2016","2016","Louisiana","22",3
+,"Lyme disease, Probable","11082","2016","2016","Oklahoma","40",0
+,"Lyme disease, Probable","11082","2016","2016","Texas","48",40
+,"Lyme disease, Probable","11082","2016","2016","Mountain","REGION8",37
+,"Lyme disease, Probable","11082","2016","2016","Arizona","04",5
+,"Lyme disease, Probable","11082","2016","2016","Colorado","08",0
+,"Lyme disease, Probable","11082","2016","2016","Idaho","16",8
+,"Lyme disease, Probable","11082","2016","2016","Montana","30",5
+,"Lyme disease, Probable","11082","2016","2016","Nevada","32",11
+,"Lyme disease, Probable","11082","2016","2016","New Mexico","35",1
+,"Lyme disease, Probable","11082","2016","2016","Utah","49",7
+,"Lyme disease, Probable","11082","2016","2016","Wyoming","56",0
+,"Lyme disease, Probable","11082","2016","2016","Pacific","REGION9",118
+,"Lyme disease, Probable","11082","2016","2016","Alaska","02",9
+,"Lyme disease, Probable","11082","2016","2016","California","06",44
+,"Lyme disease, Probable","11082","2016","2016","Hawaii","15",Not Reportable
+,"Lyme disease, Probable","11082","2016","2016","Oregon","41",48
+,"Lyme disease, Probable","11082","2016","2016","Washington","53",17
+,"Lyme disease, Probable","11082","2016","2016","Territories","REGION10",0
+,"Lyme disease, Probable","11082","2016","2016","American Samoa","60",Not Reportable
+,"Lyme disease, Probable","11082","2016","2016","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Probable","11082","2016","2016","Guam","66",0
+,"Lyme disease, Probable","11082","2016","2016","Puerto Rico","72",Not Reportable
+,"Lyme disease, Probable","11082","2016","2016","U.S. Virgin Islands","78",0
+,"Lyme disease, Probable","11082","2016","2016","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Probable","11082","2017","2017","United States","U.S.",13230
+,"Lyme disease, Probable","11082","2017","2017","New England","REGION1",2593
+,"Lyme disease, Probable","11082","2017","2017","Connecticut","09",670
+,"Lyme disease, Probable","11082","2017","2017","Maine","23",426
+,"Lyme disease, Probable","11082","2017","2017","Massachusetts","25",89
+,"Lyme disease, Probable","11082","2017","2017","New Hampshire","33",425
+,"Lyme disease, Probable","11082","2017","2017","Rhode Island","44",537
+,"Lyme disease, Probable","11082","2017","2017","Vermont","50",446
+,"Lyme disease, Probable","11082","2017","2017","Middle Atlantic","REGION2",5766
+,"Lyme disease, Probable","11082","2017","2017","New Jersey","34",1463
+,"Lyme disease, Probable","11082","2017","2017","New York (excluding New York City)","36888",1166
+,"Lyme disease, Probable","11082","2017","2017","New York City","75772",487
+,"Lyme disease, Probable","11082","2017","2017","Pennsylvania","42",2650
+,"Lyme disease, Probable","11082","2017","2017","East North Central","REGION3",1443
+,"Lyme disease, Probable","11082","2017","2017","Illinois","17",55
+,"Lyme disease, Probable","11082","2017","2017","Indiana","18",50
+,"Lyme disease, Probable","11082","2017","2017","Michigan","26",95
+,"Lyme disease, Probable","11082","2017","2017","Ohio","39",37
+,"Lyme disease, Probable","11082","2017","2017","Wisconsin","55",1206
+,"Lyme disease, Probable","11082","2017","2017","West North Central","REGION4",1150
+,"Lyme disease, Probable","11082","2017","2017","Iowa","19",143
+,"Lyme disease, Probable","11082","2017","2017","Kansas","20",27
+,"Lyme disease, Probable","11082","2017","2017","Minnesota","27",910
+,"Lyme disease, Probable","11082","2017","2017","Missouri","29",10
+,"Lyme disease, Probable","11082","2017","2017","Nebraska","31",8
+,"Lyme disease, Probable","11082","2017","2017","North Dakota","38",44
+,"Lyme disease, Probable","11082","2017","2017","South Dakota","46",8
+,"Lyme disease, Probable","11082","2017","2017","South Atlantic","REGION5",1986
+,"Lyme disease, Probable","11082","2017","2017","Delaware","10",187
+,"Lyme disease, Probable","11082","2017","2017","District of Columbia","11",22
+,"Lyme disease, Probable","11082","2017","2017","Florida","12",86
+,"Lyme disease, Probable","11082","2017","2017","Georgia","13",0
+,"Lyme disease, Probable","11082","2017","2017","Maryland","24",697
+,"Lyme disease, Probable","11082","2017","2017","North Carolina","37",225
+,"Lyme disease, Probable","11082","2017","2017","South Carolina","45",8
+,"Lyme disease, Probable","11082","2017","2017","Virginia","51",616
+,"Lyme disease, Probable","11082","2017","2017","West Virginia","54",145
+,"Lyme disease, Probable","11082","2017","2017","East South Central","REGION6",62
+,"Lyme disease, Probable","11082","2017","2017","Alabama","01",16
+,"Lyme disease, Probable","11082","2017","2017","Kentucky","21",14
+,"Lyme disease, Probable","11082","2017","2017","Mississippi","28",0
+,"Lyme disease, Probable","11082","2017","2017","Tennessee","47",32
+,"Lyme disease, Probable","11082","2017","2017","West South Central","REGION7",36
+,"Lyme disease, Probable","11082","2017","2017","Arkansas","05",4
+,"Lyme disease, Probable","11082","2017","2017","Louisiana","22",4
+,"Lyme disease, Probable","11082","2017","2017","Oklahoma","40",1
+,"Lyme disease, Probable","11082","2017","2017","Texas","48",27
+,"Lyme disease, Probable","11082","2017","2017","Mountain","REGION8",49
+,"Lyme disease, Probable","11082","2017","2017","Arizona","04",10
+,"Lyme disease, Probable","11082","2017","2017","Colorado","08",0
+,"Lyme disease, Probable","11082","2017","2017","Idaho","16",5
+,"Lyme disease, Probable","11082","2017","2017","Montana","30",8
+,"Lyme disease, Probable","11082","2017","2017","Nevada","32",10
+,"Lyme disease, Probable","11082","2017","2017","New Mexico","35",0
+,"Lyme disease, Probable","11082","2017","2017","Utah","49",15
+,"Lyme disease, Probable","11082","2017","2017","Wyoming","56",1
+,"Lyme disease, Probable","11082","2017","2017","Pacific","REGION9",145
+,"Lyme disease, Probable","11082","2017","2017","Alaska","02",2
+,"Lyme disease, Probable","11082","2017","2017","California","06",61
+,"Lyme disease, Probable","11082","2017","2017","Hawaii","15",Not Reportable
+,"Lyme disease, Probable","11082","2017","2017","Oregon","41",71
+,"Lyme disease, Probable","11082","2017","2017","Washington","53",11
+,"Lyme disease, Probable","11082","2017","2017","Territories","REGION10",0
+,"Lyme disease, Probable","11082","2017","2017","American Samoa","60",Not Reportable
+,"Lyme disease, Probable","11082","2017","2017","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Probable","11082","2017","2017","Guam","66",0
+,"Lyme disease, Probable","11082","2017","2017","Puerto Rico","72",Not Reportable
+,"Lyme disease, Probable","11082","2017","2017","U.S. Virgin Islands","78",0
+,"Lyme disease, Probable","11082","2017","2017","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Probable","11082","2018","2018","United States","U.S.",10108
+,"Lyme disease, Probable","11082","2018","2018","New England","REGION1",2067
+,"Lyme disease, Probable","11082","2018","2018","Connecticut","09",591
+,"Lyme disease, Probable","11082","2018","2018","Maine","23",294
+,"Lyme disease, Probable","11082","2018","2018","Massachusetts","25",3
+,"Lyme disease, Probable","11082","2018","2018","New Hampshire","33",501
+,"Lyme disease, Probable","11082","2018","2018","Rhode Island","44",450
+,"Lyme disease, Probable","11082","2018","2018","Vermont","50",228
+,"Lyme disease, Probable","11082","2018","2018","Middle Atlantic","REGION2",4604
+,"Lyme disease, Probable","11082","2018","2018","New Jersey","34",1124
+,"Lyme disease, Probable","11082","2018","2018","New York (excluding New York City)","36888",810
+,"Lyme disease, Probable","11082","2018","2018","New York City","75772",382
+,"Lyme disease, Probable","11082","2018","2018","Pennsylvania","42",2288
+,"Lyme disease, Probable","11082","2018","2018","East North Central","REGION3",1046
+,"Lyme disease, Probable","11082","2018","2018","Illinois","17",87
+,"Lyme disease, Probable","11082","2018","2018","Indiana","18",83
+,"Lyme disease, Probable","11082","2018","2018","Michigan","26",78
+,"Lyme disease, Probable","11082","2018","2018","Ohio","39",50
+,"Lyme disease, Probable","11082","2018","2018","Wisconsin","55",748
+,"Lyme disease, Probable","11082","2018","2018","West North Central","REGION4",842
+,"Lyme disease, Probable","11082","2018","2018","Iowa","19",192
+,"Lyme disease, Probable","11082","2018","2018","Kansas","20",22
+,"Lyme disease, Probable","11082","2018","2018","Minnesota","27",591
+,"Lyme disease, Probable","11082","2018","2018","Missouri","29",8
+,"Lyme disease, Probable","11082","2018","2018","Nebraska","31",7
+,"Lyme disease, Probable","11082","2018","2018","North Dakota","38",19
+,"Lyme disease, Probable","11082","2018","2018","South Dakota","46",3
+,"Lyme disease, Probable","11082","2018","2018","South Atlantic","REGION5",1309
+,"Lyme disease, Probable","11082","2018","2018","Delaware","10",15
+,"Lyme disease, Probable","11082","2018","2018","District of Columbia","11",22
+,"Lyme disease, Probable","11082","2018","2018","Florida","12",71
+,"Lyme disease, Probable","11082","2018","2018","Georgia","13",15
+,"Lyme disease, Probable","11082","2018","2018","Maryland","24",488
+,"Lyme disease, Probable","11082","2018","2018","North Carolina","37",156
+,"Lyme disease, Probable","11082","2018","2018","South Carolina","45",30
+,"Lyme disease, Probable","11082","2018","2018","Virginia","51",395
+,"Lyme disease, Probable","11082","2018","2018","West Virginia","54",117
+,"Lyme disease, Probable","11082","2018","2018","East South Central","REGION6",54
+,"Lyme disease, Probable","11082","2018","2018","Alabama","01",16
+,"Lyme disease, Probable","11082","2018","2018","Kentucky","21",18
+,"Lyme disease, Probable","11082","2018","2018","Mississippi","28",3
+,"Lyme disease, Probable","11082","2018","2018","Tennessee","47",17
+,"Lyme disease, Probable","11082","2018","2018","West South Central","REGION7",33
+,"Lyme disease, Probable","11082","2018","2018","Arkansas","05",4
+,"Lyme disease, Probable","11082","2018","2018","Louisiana","22",2
+,"Lyme disease, Probable","11082","2018","2018","Oklahoma","40",0
+,"Lyme disease, Probable","11082","2018","2018","Texas","48",27
+,"Lyme disease, Probable","11082","2018","2018","Mountain","REGION8",33
+,"Lyme disease, Probable","11082","2018","2018","Arizona","04",0
+,"Lyme disease, Probable","11082","2018","2018","Colorado","08",0
+,"Lyme disease, Probable","11082","2018","2018","Idaho","16",4
+,"Lyme disease, Probable","11082","2018","2018","Montana","30",2
+,"Lyme disease, Probable","11082","2018","2018","Nevada","32",9
+,"Lyme disease, Probable","11082","2018","2018","New Mexico","35",2
+,"Lyme disease, Probable","11082","2018","2018","Utah","49",16
+,"Lyme disease, Probable","11082","2018","2018","Wyoming","56",0
+,"Lyme disease, Probable","11082","2018","2018","Pacific","REGION9",120
+,"Lyme disease, Probable","11082","2018","2018","Alaska","02",3
+,"Lyme disease, Probable","11082","2018","2018","California","06",42
+,"Lyme disease, Probable","11082","2018","2018","Hawaii","15",Not Reportable
+,"Lyme disease, Probable","11082","2018","2018","Oregon","41",63
+,"Lyme disease, Probable","11082","2018","2018","Washington","53",12
+,"Lyme disease, Probable","11082","2018","2018","Territories","REGION10",0
+,"Lyme disease, Probable","11082","2018","2018","American Samoa","60",Not Reportable
+,"Lyme disease, Probable","11082","2018","2018","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Probable","11082","2018","2018","Guam","66",0
+,"Lyme disease, Probable","11082","2018","2018","Puerto Rico","72",Not Reportable
+,"Lyme disease, Probable","11082","2018","2018","U.S. Virgin Islands","78",0
+,"Lyme disease, Probable","11082","2018","2018","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Probable","11082","2019","2019","United States","U.S.",11492
+,"Lyme disease, Probable","11082","2019","2019","New England","REGION1",2383
+,"Lyme disease, Probable","11082","2019","2019","Connecticut","09",438
+,"Lyme disease, Probable","11082","2019","2019","Maine","23",538
+,"Lyme disease, Probable","11082","2019","2019","Massachusetts","25",1
+,"Lyme disease, Probable","11082","2019","2019","New Hampshire","33",604
+,"Lyme disease, Probable","11082","2019","2019","Rhode Island","44",444
+,"Lyme disease, Probable","11082","2019","2019","Vermont","50",358
+,"Lyme disease, Probable","11082","2019","2019","Middle Atlantic","REGION2",4850
+,"Lyme disease, Probable","11082","2019","2019","New Jersey","34",1219
+,"Lyme disease, Probable","11082","2019","2019","New York (excluding New York City)","36888",1037
+,"Lyme disease, Probable","11082","2019","2019","New York City","75772",359
+,"Lyme disease, Probable","11082","2019","2019","Pennsylvania","42",2235
+,"Lyme disease, Probable","11082","2019","2019","East North Central","REGION3",1415
+,"Lyme disease, Probable","11082","2019","2019","Illinois","17",153
+,"Lyme disease, Probable","11082","2019","2019","Indiana","18",87
+,"Lyme disease, Probable","11082","2019","2019","Michigan","26",137
+,"Lyme disease, Probable","11082","2019","2019","Ohio","39",79
+,"Lyme disease, Probable","11082","2019","2019","Wisconsin","55",959
+,"Lyme disease, Probable","11082","2019","2019","West North Central","REGION4",916
+,"Lyme disease, Probable","11082","2019","2019","Iowa","19",233
+,"Lyme disease, Probable","11082","2019","2019","Kansas","20",22
+,"Lyme disease, Probable","11082","2019","2019","Minnesota","27",613
+,"Lyme disease, Probable","11082","2019","2019","Missouri","29",15
+,"Lyme disease, Probable","11082","2019","2019","Nebraska","31",6
+,"Lyme disease, Probable","11082","2019","2019","North Dakota","38",24
+,"Lyme disease, Probable","11082","2019","2019","South Dakota","46",3
+,"Lyme disease, Probable","11082","2019","2019","South Atlantic","REGION5",1643
+,"Lyme disease, Probable","11082","2019","2019","Delaware","10",22
+,"Lyme disease, Probable","11082","2019","2019","District of Columbia","11",43
+,"Lyme disease, Probable","11082","2019","2019","Florida","12",84
+,"Lyme disease, Probable","11082","2019","2019","Georgia","13",16
+,"Lyme disease, Probable","11082","2019","2019","Maryland","24",613
+,"Lyme disease, Probable","11082","2019","2019","North Carolina","37",242
+,"Lyme disease, Probable","11082","2019","2019","South Carolina","45",30
+,"Lyme disease, Probable","11082","2019","2019","Virginia","51",411
+,"Lyme disease, Probable","11082","2019","2019","West Virginia","54",182
+,"Lyme disease, Probable","11082","2019","2019","East South Central","REGION6",54
+,"Lyme disease, Probable","11082","2019","2019","Alabama","01",22
+,"Lyme disease, Probable","11082","2019","2019","Kentucky","21",10
+,"Lyme disease, Probable","11082","2019","2019","Mississippi","28",0
+,"Lyme disease, Probable","11082","2019","2019","Tennessee","47",22
+,"Lyme disease, Probable","11082","2019","2019","West South Central","REGION7",39
+,"Lyme disease, Probable","11082","2019","2019","Arkansas","05",13
+,"Lyme disease, Probable","11082","2019","2019","Louisiana","22",0
+,"Lyme disease, Probable","11082","2019","2019","Oklahoma","40",0
+,"Lyme disease, Probable","11082","2019","2019","Texas","48",26
+,"Lyme disease, Probable","11082","2019","2019","Mountain","REGION8",48
+,"Lyme disease, Probable","11082","2019","2019","Arizona","04",4
+,"Lyme disease, Probable","11082","2019","2019","Colorado","08",0
+,"Lyme disease, Probable","11082","2019","2019","Idaho","16",9
+,"Lyme disease, Probable","11082","2019","2019","Montana","30",2
+,"Lyme disease, Probable","11082","2019","2019","Nevada","32",13
+,"Lyme disease, Probable","11082","2019","2019","New Mexico","35",3
+,"Lyme disease, Probable","11082","2019","2019","Utah","49",14
+,"Lyme disease, Probable","11082","2019","2019","Wyoming","56",3
+,"Lyme disease, Probable","11082","2019","2019","Pacific","REGION9",144
+,"Lyme disease, Probable","11082","2019","2019","Alaska","02",2
+,"Lyme disease, Probable","11082","2019","2019","California","06",62
+,"Lyme disease, Probable","11082","2019","2019","Hawaii","15",Not Reportable
+,"Lyme disease, Probable","11082","2019","2019","Oregon","41",55
+,"Lyme disease, Probable","11082","2019","2019","Washington","53",25
+,"Lyme disease, Probable","11082","2019","2019","Territories","REGION10",0
+,"Lyme disease, Probable","11082","2019","2019","American Samoa","60",Not Reportable
+,"Lyme disease, Probable","11082","2019","2019","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Probable","11082","2019","2019","Guam","66",0
+,"Lyme disease, Probable","11082","2019","2019","Puerto Rico","72",Not Reportable
+,"Lyme disease, Probable","11082","2019","2019","U.S. Virgin Islands","78",0
+,"Lyme disease, Probable","11082","2019","2019","Non-U.S. Residents","REGION11",Not Available
+,"Lyme disease, Probable","11082","2020","2020","United States","U.S.",5877
+,"Lyme disease, Probable","11082","2020","2020","New England","REGION1",1006
+,"Lyme disease, Probable","11082","2020","2020","Connecticut","09",215
+,"Lyme disease, Probable","11082","2020","2020","Maine","23",304
+,"Lyme disease, Probable","11082","2020","2020","Massachusetts","25",7
+,"Lyme disease, Probable","11082","2020","2020","New Hampshire","33",127
+,"Lyme disease, Probable","11082","2020","2020","Rhode Island","44",332
+,"Lyme disease, Probable","11082","2020","2020","Vermont","50",21
+,"Lyme disease, Probable","11082","2020","2020","Middle Atlantic","REGION2",2292
+,"Lyme disease, Probable","11082","2020","2020","New Jersey","34",768
+,"Lyme disease, Probable","11082","2020","2020","New York (excluding New York City)","36888",460
+,"Lyme disease, Probable","11082","2020","2020","New York City","75772",371
+,"Lyme disease, Probable","11082","2020","2020","Pennsylvania","42",693
+,"Lyme disease, Probable","11082","2020","2020","East North Central","REGION3",1185
+,"Lyme disease, Probable","11082","2020","2020","Illinois","17",126
+,"Lyme disease, Probable","11082","2020","2020","Indiana","18",101
+,"Lyme disease, Probable","11082","2020","2020","Michigan","26",202
+,"Lyme disease, Probable","11082","2020","2020","Ohio","39",37
+,"Lyme disease, Probable","11082","2020","2020","Wisconsin","55",719
+,"Lyme disease, Probable","11082","2020","2020","West North Central","REGION4",248
+,"Lyme disease, Probable","11082","2020","2020","Iowa","19",202
+,"Lyme disease, Probable","11082","2020","2020","Kansas","20",6
+,"Lyme disease, Probable","11082","2020","2020","Minnesota","27",0
+,"Lyme disease, Probable","11082","2020","2020","Missouri","29",7
+,"Lyme disease, Probable","11082","2020","2020","Nebraska","31",1
+,"Lyme disease, Probable","11082","2020","2020","North Dakota","38",26
+,"Lyme disease, Probable","11082","2020","2020","South Dakota","46",6
+,"Lyme disease, Probable","11082","2020","2020","South Atlantic","REGION5",990
+,"Lyme disease, Probable","11082","2020","2020","Delaware","10",7
+,"Lyme disease, Probable","11082","2020","2020","District of Columbia","11",42
+,"Lyme disease, Probable","11082","2020","2020","Florida","12",56
+,"Lyme disease, Probable","11082","2020","2020","Georgia","13",27
+,"Lyme disease, Probable","11082","2020","2020","Maryland","24",318
+,"Lyme disease, Probable","11082","2020","2020","North Carolina","37",160
+,"Lyme disease, Probable","11082","2020","2020","South Carolina","45",26
+,"Lyme disease, Probable","11082","2020","2020","Virginia","51",179
+,"Lyme disease, Probable","11082","2020","2020","West Virginia","54",175
+,"Lyme disease, Probable","11082","2020","2020","East South Central","REGION6",50
+,"Lyme disease, Probable","11082","2020","2020","Alabama","01",5
+,"Lyme disease, Probable","11082","2020","2020","Kentucky","21",21
+,"Lyme disease, Probable","11082","2020","2020","Mississippi","28",1
+,"Lyme disease, Probable","11082","2020","2020","Tennessee","47",23
+,"Lyme disease, Probable","11082","2020","2020","West South Central","REGION7",15
+,"Lyme disease, Probable","11082","2020","2020","Arkansas","05",11
+,"Lyme disease, Probable","11082","2020","2020","Louisiana","22",1
+,"Lyme disease, Probable","11082","2020","2020","Oklahoma","40",0
+,"Lyme disease, Probable","11082","2020","2020","Texas","48",3
+,"Lyme disease, Probable","11082","2020","2020","Mountain","REGION8",18
+,"Lyme disease, Probable","11082","2020","2020","Arizona","04",1
+,"Lyme disease, Probable","11082","2020","2020","Colorado","08",0
+,"Lyme disease, Probable","11082","2020","2020","Idaho","16",4
+,"Lyme disease, Probable","11082","2020","2020","Montana","30",0
+,"Lyme disease, Probable","11082","2020","2020","Nevada","32",4
+,"Lyme disease, Probable","11082","2020","2020","New Mexico","35",0
+,"Lyme disease, Probable","11082","2020","2020","Utah","49",9
+,"Lyme disease, Probable","11082","2020","2020","Wyoming","56",0
+,"Lyme disease, Probable","11082","2020","2020","Pacific","REGION9",73
+,"Lyme disease, Probable","11082","2020","2020","Alaska","02",0
+,"Lyme disease, Probable","11082","2020","2020","California","06",27
+,"Lyme disease, Probable","11082","2020","2020","Hawaii","15",Not Reportable
+,"Lyme disease, Probable","11082","2020","2020","Oregon","41",34
+,"Lyme disease, Probable","11082","2020","2020","Washington","53",12
+,"Lyme disease, Probable","11082","2020","2020","Territories","REGION10",0
+,"Lyme disease, Probable","11082","2020","2020","American Samoa","60",Not Reportable
+,"Lyme disease, Probable","11082","2020","2020","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Probable","11082","2020","2020","Guam","66",0
+,"Lyme disease, Probable","11082","2020","2020","Puerto Rico","72",Not Reportable
+,"Lyme disease, Probable","11082","2020","2020","U.S. Virgin Islands","78",0
+,"Lyme disease, Probable","11082","2020","2020","Non-U.S. Residents","REGION11",0
+,"Lyme disease, Probable","11082","2021","2021","United States","U.S.",8399
+,"Lyme disease, Probable","11082","2021","2021","New England","REGION1",1124
+,"Lyme disease, Probable","11082","2021","2021","Connecticut","09",149
+,"Lyme disease, Probable","11082","2021","2021","Maine","23",366
+,"Lyme disease, Probable","11082","2021","2021","Massachusetts","25",23
+,"Lyme disease, Probable","11082","2021","2021","New Hampshire","33",171
+,"Lyme disease, Probable","11082","2021","2021","Rhode Island","44",408
+,"Lyme disease, Probable","11082","2021","2021","Vermont","50",7
+,"Lyme disease, Probable","11082","2021","2021","Middle Atlantic","REGION2",2690
+,"Lyme disease, Probable","11082","2021","2021","New Jersey","34",1049
+,"Lyme disease, Probable","11082","2021","2021","New York (excluding New York City)","36888",683
+,"Lyme disease, Probable","11082","2021","2021","New York City","75772",391
+,"Lyme disease, Probable","11082","2021","2021","Pennsylvania","42",567
+,"Lyme disease, Probable","11082","2021","2021","East North Central","REGION3",1753
+,"Lyme disease, Probable","11082","2021","2021","Illinois","17",216
+,"Lyme disease, Probable","11082","2021","2021","Indiana","18",150
+,"Lyme disease, Probable","11082","2021","2021","Michigan","26",402
+,"Lyme disease, Probable","11082","2021","2021","Ohio","39",29
+,"Lyme disease, Probable","11082","2021","2021","Wisconsin","55",956
+,"Lyme disease, Probable","11082","2021","2021","West North Central","REGION4",1198
+,"Lyme disease, Probable","11082","2021","2021","Iowa","19",272
+,"Lyme disease, Probable","11082","2021","2021","Kansas","20",16
+,"Lyme disease, Probable","11082","2021","2021","Minnesota","27",869
+,"Lyme disease, Probable","11082","2021","2021","Missouri","29",6
+,"Lyme disease, Probable","11082","2021","2021","Nebraska","31",4
+,"Lyme disease, Probable","11082","2021","2021","North Dakota","38",21
+,"Lyme disease, Probable","11082","2021","2021","South Dakota","46",10
+,"Lyme disease, Probable","11082","2021","2021","South Atlantic","REGION5",1399
+,"Lyme disease, Probable","11082","2021","2021","Delaware","10",81
+,"Lyme disease, Probable","11082","2021","2021","District of Columbia","11",38
+,"Lyme disease, Probable","11082","2021","2021","Florida","12",84
+,"Lyme disease, Probable","11082","2021","2021","Georgia","13",26
+,"Lyme disease, Probable","11082","2021","2021","Maryland","24",356
+,"Lyme disease, Probable","11082","2021","2021","North Carolina","37",189
+,"Lyme disease, Probable","11082","2021","2021","South Carolina","45",30
+,"Lyme disease, Probable","11082","2021","2021","Virginia","51",237
+,"Lyme disease, Probable","11082","2021","2021","West Virginia","54",358
+,"Lyme disease, Probable","11082","2021","2021","East South Central","REGION6",82
+,"Lyme disease, Probable","11082","2021","2021","Alabama","01",27
+,"Lyme disease, Probable","11082","2021","2021","Kentucky","21",34
+,"Lyme disease, Probable","11082","2021","2021","Mississippi","28",0
+,"Lyme disease, Probable","11082","2021","2021","Tennessee","47",21
+,"Lyme disease, Probable","11082","2021","2021","West South Central","REGION7",27
+,"Lyme disease, Probable","11082","2021","2021","Arkansas","05",11
+,"Lyme disease, Probable","11082","2021","2021","Louisiana","22",4
+,"Lyme disease, Probable","11082","2021","2021","Oklahoma","40",0
+,"Lyme disease, Probable","11082","2021","2021","Texas","48",12
+,"Lyme disease, Probable","11082","2021","2021","Mountain","REGION8",22
+,"Lyme disease, Probable","11082","2021","2021","Arizona","04",0
+,"Lyme disease, Probable","11082","2021","2021","Colorado","08",0
+,"Lyme disease, Probable","11082","2021","2021","Idaho","16",1
+,"Lyme disease, Probable","11082","2021","2021","Montana","30",5
+,"Lyme disease, Probable","11082","2021","2021","Nevada","32",9
+,"Lyme disease, Probable","11082","2021","2021","New Mexico","35",0
+,"Lyme disease, Probable","11082","2021","2021","Utah","49",5
+,"Lyme disease, Probable","11082","2021","2021","Wyoming","56",2
+,"Lyme disease, Probable","11082","2021","2021","Pacific","REGION9",104
+,"Lyme disease, Probable","11082","2021","2021","Alaska","02",0
+,"Lyme disease, Probable","11082","2021","2021","California","06",28
+,"Lyme disease, Probable","11082","2021","2021","Hawaii","15",Not Reportable
+,"Lyme disease, Probable","11082","2021","2021","Oregon","41",59
+,"Lyme disease, Probable","11082","2021","2021","Washington","53",17
+,"Lyme disease, Probable","11082","2021","2021","Territories","REGION10",0
+,"Lyme disease, Probable","11082","2021","2021","American Samoa","60",Not Reportable
+,"Lyme disease, Probable","11082","2021","2021","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Probable","11082","2021","2021","Guam","66",0
+,"Lyme disease, Probable","11082","2021","2021","Puerto Rico","72",Not Reportable
+,"Lyme disease, Probable","11082","2021","2021","U.S. Virgin Islands","78",0
+,"Lyme disease, Probable","11082","2021","2021","Non-U.S. Residents","REGION11",0
+,"Lyme disease, Probable","11082","2022","2022","United States","U.S.",60362
+,"Lyme disease, Probable","11082","2022","2022","New England","REGION1",14450
+,"Lyme disease, Probable","11082","2022","2022","Connecticut","09",2022
+,"Lyme disease, Probable","11082","2022","2022","Maine","23",2653
+,"Lyme disease, Probable","11082","2022","2022","Massachusetts","25",5052
+,"Lyme disease, Probable","11082","2022","2022","New Hampshire","33",1085
+,"Lyme disease, Probable","11082","2022","2022","Rhode Island","44",2326
+,"Lyme disease, Probable","11082","2022","2022","Vermont","50",1312
+,"Lyme disease, Probable","11082","2022","2022","Middle Atlantic","REGION2",30985
+,"Lyme disease, Probable","11082","2022","2022","New Jersey","34",5897
+,"Lyme disease, Probable","11082","2022","2022","New York (excluding New York City)","36888",14659
+,"Lyme disease, Probable","11082","2022","2022","New York City","75772",2016
+,"Lyme disease, Probable","11082","2022","2022","Pennsylvania","42",8413
+,"Lyme disease, Probable","11082","2022","2022","East North Central","REGION3",5542
+,"Lyme disease, Probable","11082","2022","2022","Illinois","17",50
+,"Lyme disease, Probable","11082","2022","2022","Indiana","18",76
+,"Lyme disease, Probable","11082","2022","2022","Michigan","26",30
+,"Lyme disease, Probable","11082","2022","2022","Ohio","39",178
+,"Lyme disease, Probable","11082","2022","2022","Wisconsin","55",5208
+,"Lyme disease, Probable","11082","2022","2022","West North Central","REGION4",2705
+,"Lyme disease, Probable","11082","2022","2022","Iowa","19",7
+,"Lyme disease, Probable","11082","2022","2022","Kansas","20",6
+,"Lyme disease, Probable","11082","2022","2022","Minnesota","27",2685
+,"Lyme disease, Probable","11082","2022","2022","Missouri","29",3
+,"Lyme disease, Probable","11082","2022","2022","Nebraska","31",1
+,"Lyme disease, Probable","11082","2022","2022","North Dakota","38",2
+,"Lyme disease, Probable","11082","2022","2022","South Dakota","46",1
+,"Lyme disease, Probable","11082","2022","2022","South Atlantic","REGION5",6464
+,"Lyme disease, Probable","11082","2022","2022","Delaware","10",298
+,"Lyme disease, Probable","11082","2022","2022","District of Columbia","11",77
+,"Lyme disease, Probable","11082","2022","2022","Florida","12",132
+,"Lyme disease, Probable","11082","2022","2022","Georgia","13",13
+,"Lyme disease, Probable","11082","2022","2022","Maryland","24",2035
+,"Lyme disease, Probable","11082","2022","2022","North Carolina","37",28
+,"Lyme disease, Probable","11082","2022","2022","South Carolina","45",8
+,"Lyme disease, Probable","11082","2022","2022","Virginia","51",1403
+,"Lyme disease, Probable","11082","2022","2022","West Virginia","54",2470
+,"Lyme disease, Probable","11082","2022","2022","East South Central","REGION6",100
+,"Lyme disease, Probable","11082","2022","2022","Alabama","01",17
+,"Lyme disease, Probable","11082","2022","2022","Kentucky","21",64
+,"Lyme disease, Probable","11082","2022","2022","Mississippi","28",2
+,"Lyme disease, Probable","11082","2022","2022","Tennessee","47",17
+,"Lyme disease, Probable","11082","2022","2022","West South Central","REGION7",4
+,"Lyme disease, Probable","11082","2022","2022","Arkansas","05",0
+,"Lyme disease, Probable","11082","2022","2022","Louisiana","22",2
+,"Lyme disease, Probable","11082","2022","2022","Oklahoma","40",0
+,"Lyme disease, Probable","11082","2022","2022","Texas","48",2
+,"Lyme disease, Probable","11082","2022","2022","Mountain","REGION8",31
+,"Lyme disease, Probable","11082","2022","2022","Arizona","04",1
+,"Lyme disease, Probable","11082","2022","2022","Colorado","08",4
+,"Lyme disease, Probable","11082","2022","2022","Idaho","16",3
+,"Lyme disease, Probable","11082","2022","2022","Montana","30",1
+,"Lyme disease, Probable","11082","2022","2022","Nevada","32",6
+,"Lyme disease, Probable","11082","2022","2022","New Mexico","35",2
+,"Lyme disease, Probable","11082","2022","2022","Utah","49",11
+,"Lyme disease, Probable","11082","2022","2022","Wyoming","56",3
+,"Lyme disease, Probable","11082","2022","2022","Pacific","REGION9",81
+,"Lyme disease, Probable","11082","2022","2022","Alaska","02",3
+,"Lyme disease, Probable","11082","2022","2022","California","06",25
+,"Lyme disease, Probable","11082","2022","2022","Hawaii","15",Not Reportable
+,"Lyme disease, Probable","11082","2022","2022","Oregon","41",53
+,"Lyme disease, Probable","11082","2022","2022","Washington","53",0
+,"Lyme disease, Probable","11082","2022","2022","Territories","REGION10",0
+,"Lyme disease, Probable","11082","2022","2022","American Samoa","60",Not Reportable
+,"Lyme disease, Probable","11082","2022","2022","Commonwealth of Northern Mariana Islands","69",0
+,"Lyme disease, Probable","11082","2022","2022","Guam","66",0
+,"Lyme disease, Probable","11082","2022","2022","Puerto Rico","72",Not Reportable
+,"Lyme disease, Probable","11082","2022","2022","U.S. Virgin Islands","78",0
+,"Lyme disease, Probable","11082","2022","2022","Non-U.S. Residents","REGION11",0
+"---"
+"Dataset: NNDSS Annual Summary Data 2016-2022"
+"Query Parameters:"
+"Disease: Lyme disease, Total; Lyme disease, Confirmed; Lyme disease, Probable"
+"Group By: Disease; Year; Regions/States"
+"Show Totals: Disabled"
+"Show Zero Values: True"
+"Calculate Rates Per: 100,000"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/nndss.html for more information."
+"---"
+"Query Date: Aug 23, 2025 6:43:41 AM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention. National Notifiable Diseases Surveillance System (NNDSS) Annual"
+"Summary Data for years 2016-2022, United States, CDC WONDER online database. Accessed at"
+"http://wonder.cdc.gov/nndss-annual-summary.html on Aug 23, 2025 6:43:41 AM"
+"---"
+Messages:
+"1. Totals are disabled when data are grouped Regions/States, Regions, or States."
+"---"
+Footnotes:
+"1. Zero when no reported cases ? The reporting jurisdiction did not submit any cases to CDC. Not reportable ? The disease or"
+"condition was not reportable by law, statute, or regulation in the reporting jurisdiction. Unavailable ? The data are"
+"unavailable. See Caveats below for more information."
+"---"
+Caveats:
+"1. 'Not Reportable' appears when data is not available for a state for an event in a single year because it was not not"
+"reportable."
+"2. 'Not Available' appears when population data is not available due to its removal because event was Not Nationally Notifiable,"
+"Not Reportable, or Unavailable."
+"3. When the number of cases is zero, the reporting jurisdiction did not submit any cases to CDC."
+"4. When evaluating event case counts over time, you should carefully consider the effect that event case definition revisions"
+"(e.g. combining, subsetting, and retirement of events) will have on your query results. More information:"
+"http://wonder.cdc.gov/wonder/help/nndss.html#Reporting."
+"5. Acknowledgment: CDC acknowledges the local, state, and territorial health departments that collected the data from a range of"
+"case ascertainment sources (e.g. healthcare providers, hospitals, laboratories) and reported these data to CDC's National"
+"Notifiable Diseases Surveillance System."
+"6. Population estimates for calculating incidence rates are mid-year resident populations for the reporting jurisdictions from"
+"the most recent series of estimates available at the time of publication. Congenital syphilis incidence rates are calculated"
+"with the number of live births in the reporting jurisdictions for the year. More information:"
+"http://wonder.cdc.gov/wonder/help/nndss.html#Population-Sources."
+"7. When the national frequency of a disease is less than 25 cases in a year, then the data for race and ethnicity are"
+"categorized as Suppressed. More information: http://wonder.cdc.gov/wonder/help/nndss.html#Privacy-Policies."
+"8. Values in charts and maps refer to statistical measures, such as Case Counts, Populations and Rates. Codes refer to the brief"
+"designation assigned to category labels, such as the Federal Information Processing System (FIPS) code 36 for New York State."
+"9. Any variation of disease incidence by race or ethnicity does not reflect biological differences but reflects systemic,"
+"cultural, behavioral, and social factors including structural racism."
