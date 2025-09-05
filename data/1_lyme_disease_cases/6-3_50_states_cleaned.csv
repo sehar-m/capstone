@@ -1,0 +1,351 @@
+,Year,States,Confirmed Case Count
+0,2016.0,Alabama,17
+1,2016.0,Alaska,6
+2,2016.0,Arizona,8
+3,2016.0,Arkansas,0
+4,2016.0,California,90
+5,2016.0,Colorado,0
+6,2016.0,Connecticut,1238
+7,2016.0,Delaware,391
+8,2016.0,Florida,132
+9,2016.0,Georgia,4
+10,2016.0,Hawaii,0
+11,2016.0,Idaho,9
+12,2016.0,Illinois,233
+13,2016.0,Indiana,127
+14,2016.0,Iowa,76
+15,2016.0,Kansas,16
+16,2016.0,Kentucky,16
+17,2016.0,Louisiana,4
+18,2016.0,Maine,1151
+19,2016.0,Maryland,1274
+20,2016.0,Massachusetts,146
+21,2016.0,Michigan,159
+22,2016.0,Minnesota,1304
+23,2016.0,Mississippi,1
+24,2016.0,Missouri,1
+25,2016.0,Montana,12
+26,2016.0,Nebraska,10
+27,2016.0,Nevada,4
+28,2016.0,New Hampshire,691
+29,2016.0,New Jersey,3332
+30,2016.0,New Mexico,0
+31,2016.0,New York,2623
+32,2016.0,North Carolina,32
+33,2016.0,North Dakota,9
+34,2016.0,Ohio,122
+35,2016.0,Oklahoma,0
+36,2016.0,Oregon,13
+37,2016.0,Pennsylvania,8988
+38,2016.0,Rhode Island,535
+39,2016.0,South Carolina,25
+40,2016.0,South Dakota,8
+41,2016.0,Tennessee,7
+42,2016.0,Texas,31
+43,2016.0,Utah,12
+44,2016.0,Vermont,488
+45,2016.0,Virginia,976
+46,2016.0,Washington,14
+47,2016.0,West Virginia,297
+48,2016.0,Wisconsin,1504
+49,2016.0,Wyoming,1
+50,2017.0,Alabama,25
+51,2017.0,Alaska,8
+52,2017.0,Arizona,18
+53,2017.0,Arkansas,2
+54,2017.0,California,84
+55,2017.0,Colorado,4
+56,2017.0,Connecticut,1381
+57,2017.0,Delaware,421
+58,2017.0,Florida,124
+59,2017.0,Georgia,8
+60,2017.0,Hawaii,0
+61,2017.0,Idaho,15
+62,2017.0,Illinois,218
+63,2017.0,Indiana,92
+64,2017.0,Iowa,112
+65,2017.0,Kansas,13
+66,2017.0,Kentucky,6
+67,2017.0,Louisiana,8
+68,2017.0,Maine,1424
+69,2017.0,Maryland,1194
+70,2017.0,Massachusetts,321
+71,2017.0,Michigan,196
+72,2017.0,Minnesota,1408
+73,2017.0,Mississippi,1
+74,2017.0,Missouri,2
+75,2017.0,Montana,4
+76,2017.0,Nebraska,6
+77,2017.0,Nevada,7
+78,2017.0,New Hampshire,956
+79,2017.0,New Jersey,3629
+80,2017.0,New Mexico,3
+81,2017.0,New York,3502
+82,2017.0,North Carolina,70
+83,2017.0,North Dakota,12
+84,2017.0,Ohio,233
+85,2017.0,Oklahoma,0
+86,2017.0,Oregon,13
+87,2017.0,Pennsylvania,9250
+88,2017.0,Rhode Island,595
+89,2017.0,South Carolina,13
+90,2017.0,South Dakota,4
+91,2017.0,Tennessee,15
+92,2017.0,Texas,31
+93,2017.0,Utah,10
+94,2017.0,Vermont,646
+95,2017.0,Virginia,1041
+96,2017.0,Washington,26
+97,2017.0,West Virginia,503
+98,2017.0,Wisconsin,1794
+99,2017.0,Wyoming,3
+100,2018.0,Alabama,20
+101,2018.0,Alaska,8
+102,2018.0,Arizona,7
+103,2018.0,Arkansas,0
+104,2018.0,California,62
+105,2018.0,Colorado,3
+106,2018.0,Connecticut,1268
+107,2018.0,Delaware,505
+108,2018.0,Florida,98
+109,2018.0,Georgia,4
+110,2018.0,Hawaii,0
+111,2018.0,Idaho,5
+112,2018.0,Illinois,189
+113,2018.0,Indiana,72
+114,2018.0,Iowa,91
+115,2018.0,Kansas,8
+116,2018.0,Kentucky,4
+117,2018.0,Louisiana,2
+118,2018.0,Maine,1111
+119,2018.0,Maryland,894
+120,2018.0,Massachusetts,13
+121,2018.0,Michigan,184
+122,2018.0,Minnesota,950
+123,2018.0,Mississippi,1
+124,2018.0,Missouri,3
+125,2018.0,Montana,5
+126,2018.0,Nebraska,8
+127,2018.0,Nevada,5
+128,2018.0,New Hampshire,927
+129,2018.0,New Jersey,2876
+130,2018.0,New Mexico,0
+131,2018.0,New York,2446
+132,2018.0,North Carolina,56
+133,2018.0,North Dakota,14
+134,2018.0,Ohio,243
+135,2018.0,Oklahoma,0
+136,2018.0,Oregon,7
+137,2018.0,Pennsylvania,7920
+138,2018.0,Rhode Island,661
+139,2018.0,South Carolina,9
+140,2018.0,South Dakota,4
+141,2018.0,Tennessee,12
+142,2018.0,Texas,20
+143,2018.0,Utah,11
+144,2018.0,Vermont,348
+145,2018.0,Virginia,744
+146,2018.0,Washington,8
+147,2018.0,West Virginia,554
+148,2018.0,Wisconsin,1121
+149,2018.0,Wyoming,0
+150,2019.0,Alabama,44
+151,2019.0,Alaska,1
+152,2019.0,Arizona,6
+153,2019.0,Arkansas,5
+154,2019.0,California,82
+155,2019.0,Colorado,8
+156,2019.0,Connecticut,795
+157,2019.0,Delaware,619
+158,2019.0,Florida,78
+159,2019.0,Georgia,2
+160,2019.0,Hawaii,0
+161,2019.0,Idaho,5
+162,2019.0,Illinois,242
+163,2019.0,Indiana,102
+164,2019.0,Iowa,70
+165,2019.0,Kansas,13
+166,2019.0,Kentucky,12
+167,2019.0,Louisiana,8
+168,2019.0,Maine,1629
+169,2019.0,Maryland,804
+170,2019.0,Massachusetts,6
+171,2019.0,Michigan,276
+172,2019.0,Minnesota,915
+173,2019.0,Mississippi,4
+174,2019.0,Missouri,2
+175,2019.0,Montana,6
+176,2019.0,Nebraska,4
+177,2019.0,Nevada,4
+178,2019.0,New Hampshire,1106
+179,2019.0,New Jersey,2400
+180,2019.0,New Mexico,4
+181,2019.0,New York,2847
+182,2019.0,North Carolina,92
+183,2019.0,North Dakota,14
+184,2019.0,Ohio,388
+185,2019.0,Oklahoma,0
+186,2019.0,Oregon,10
+187,2019.0,Pennsylvania,6763
+188,2019.0,Rhode Island,527
+189,2019.0,South Carolina,17
+190,2019.0,South Dakota,7
+191,2019.0,Tennessee,23
+192,2019.0,Texas,15
+193,2019.0,Utah,5
+194,2019.0,Vermont,706
+195,2019.0,Virginia,788
+196,2019.0,Washington,18
+197,2019.0,West Virginia,703
+198,2019.0,Wisconsin,1219
+199,2019.0,Wyoming,2
+200,2020.0,Alabama,9
+201,2020.0,Alaska,0
+202,2020.0,Arizona,1
+203,2020.0,Arkansas,1
+204,2020.0,California,26
+205,2020.0,Colorado,0
+206,2020.0,Connecticut,399
+207,2020.0,Delaware,348
+208,2020.0,Florida,65
+209,2020.0,Georgia,5
+210,2020.0,Hawaii,0
+211,2020.0,Idaho,2
+212,2020.0,Illinois,169
+213,2020.0,Indiana,111
+214,2020.0,Iowa,55
+215,2020.0,Kansas,11
+216,2020.0,Kentucky,11
+217,2020.0,Louisiana,1
+218,2020.0,Maine,824
+219,2020.0,Maryland,524
+220,2020.0,Massachusetts,100
+221,2020.0,Michigan,266
+222,2020.0,Minnesota,0
+223,2020.0,Mississippi,0
+224,2020.0,Missouri,0
+225,2020.0,Montana,3
+226,2020.0,Nebraska,4
+227,2020.0,Nevada,0
+228,2020.0,New Hampshire,172
+229,2020.0,New Jersey,1798
+230,2020.0,New Mexico,0
+231,2020.0,New York,1409
+232,2020.0,North Carolina,104
+233,2020.0,North Dakota,10
+234,2020.0,Ohio,372
+235,2020.0,Oklahoma,0
+236,2020.0,Oregon,5
+237,2020.0,Pennsylvania,2641
+238,2020.0,Rhode Island,507
+239,2020.0,South Carolina,22
+240,2020.0,South Dakota,2
+241,2020.0,Tennessee,15
+242,2020.0,Texas,8
+243,2020.0,Utah,5
+244,2020.0,Vermont,38
+245,2020.0,Virginia,376
+246,2020.0,Washington,8
+247,2020.0,West Virginia,890
+248,2020.0,Wisconsin,728
+249,2020.0,Wyoming,0
+250,2021.0,Alabama,24
+251,2021.0,Alaska,0
+252,2021.0,Arizona,3
+253,2021.0,Arkansas,0
+254,2021.0,California,78
+255,2021.0,Colorado,0
+256,2021.0,Connecticut,392
+257,2021.0,Delaware,59
+258,2021.0,Florida,109
+259,2021.0,Georgia,9
+260,2021.0,Hawaii,0
+261,2021.0,Idaho,5
+262,2021.0,Illinois,324
+263,2021.0,Indiana,164
+264,2021.0,Iowa,87
+265,2021.0,Kansas,6
+266,2021.0,Kentucky,7
+267,2021.0,Louisiana,0
+268,2021.0,Maine,1144
+269,2021.0,Maryland,560
+270,2021.0,Massachusetts,4
+271,2021.0,Michigan,460
+272,2021.0,Minnesota,1033
+273,2021.0,Mississippi,1
+274,2021.0,Missouri,1
+275,2021.0,Montana,8
+276,2021.0,Nebraska,6
+277,2021.0,Nevada,8
+278,2021.0,New Hampshire,226
+279,2021.0,New Jersey,2469
+280,2021.0,New Mexico,2
+281,2021.0,New York,1932
+282,2021.0,North Carolina,149
+283,2021.0,North Dakota,13
+284,2021.0,Ohio,561
+285,2021.0,Oklahoma,0
+286,2021.0,Oregon,15
+287,2021.0,Pennsylvania,2333
+288,2021.0,Rhode Island,572
+289,2021.0,South Carolina,46
+290,2021.0,South Dakota,6
+291,2021.0,Tennessee,36
+292,2021.0,Texas,20
+293,2021.0,Utah,13
+294,2021.0,Vermont,108
+295,2021.0,Virginia,468
+296,2021.0,Washington,26
+297,2021.0,West Virginia,1434
+298,2021.0,Wisconsin,1237
+299,2021.0,Wyoming,0
+300,2022.0,Alabama,15
+301,2022.0,Alaska,4
+302,2022.0,Arizona,8
+303,2022.0,Arkansas,2
+304,2022.0,California,52
+305,2022.0,Colorado,6
+306,2022.0,Connecticut,0
+307,2022.0,Delaware,0
+308,2022.0,Florida,101
+309,2022.0,Georgia,18
+310,2022.0,Hawaii,0
+311,2022.0,Idaho,7
+312,2022.0,Illinois,209
+313,2022.0,Indiana,160
+314,2022.0,Iowa,147
+315,2022.0,Kansas,3
+316,2022.0,Kentucky,8
+317,2022.0,Louisiana,3
+318,2022.0,Maine,0
+319,2022.0,Maryland,0
+320,2022.0,Massachusetts,0
+321,2022.0,Michigan,527
+322,2022.0,Minnesota,0
+323,2022.0,Mississippi,1
+324,2022.0,Missouri,4
+325,2022.0,Montana,12
+326,2022.0,Nebraska,8
+327,2022.0,Nevada,4
+328,2022.0,New Hampshire,0
+329,2022.0,New Jersey,0
+330,2022.0,New Mexico,1
+331,2022.0,New York,0
+332,2022.0,North Carolina,251
+333,2022.0,North Dakota,20
+334,2022.0,Ohio,375
+335,2022.0,Oklahoma,0
+336,2022.0,Oregon,8
+337,2022.0,Pennsylvania,0
+338,2022.0,Rhode Island,0
+339,2022.0,South Carolina,36
+340,2022.0,South Dakota,11
+341,2022.0,Tennessee,15
+342,2022.0,Texas,21
+343,2022.0,Utah,5
+344,2022.0,Vermont,0
+345,2022.0,Virginia,0
+346,2022.0,Washington,23
+347,2022.0,West Virginia,0
+348,2022.0,Wisconsin,0
+349,2022.0,Wyoming,1
